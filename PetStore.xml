@@ -1,0 +1,372 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+0,0,android.clients.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,android.clients.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1784703157494,166,/generate_204-1,204,No Content,,,true,,146,319,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,144
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,inputsuggestions.msdxcdn.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,inputsuggestions.msdxcdn.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,clientservices.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,inputsuggestions.msdxcdn.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,inputsuggestions.msdxcdn.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1784703165378,55,/generate_204-2,204,No Content,,,true,,146,319,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,31
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1784703165853,288,/r/r1.crl-3,304,Not Modified,,,true,,242,195,0,0,http://c.pki.goog/r/r1.crl,0,0,103
+1784703166153,164,/-4,304,Not Modified,,text,true,,266,222,0,0,http://x1.c.lencr.org/,0,0,141
+1784703166329,149,/-5,304,Not Modified,,text,true,,266,222,0,0,http://x2.c.lencr.org/,0,0,125
+1784703166492,160,/-6,304,Not Modified,,text,true,,266,222,0,0,http://ye.c.lencr.org/,0,0,82
+1784703166668,85,/r/gsr1.crl-7,304,Not Modified,,,true,,241,197,0,0,http://c.pki.goog/r/gsr1.crl,0,0,26
+1784703166764,45,/r/r4.crl-8,304,Not Modified,,,true,,242,195,0,0,http://c.pki.goog/r/r4.crl,0,0,23
+1784703166821,140,/-9,304,Not Modified,,text,true,,266,222,0,0,http://yr.c.lencr.org/,0,0,49
+0,0,update.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,update.googleapis.com:443,,"Connection reset
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1198,0,0,0,null,0,0,0
+1784703167611,479,/service/update2/json?cup2key=16:M3uyQGWqHGxlwV5fzb2ZHlLbCv3w_FZFF4IuxxBFqQs&cup2hreq=ee6c90adee7b715012f16a4fa1b30f9bad432335c86f5f45a928ac183f0b1066-10,200,OK,,text,true,,1918,9306,0,0,http://update.googleapis.com/service/update2/json?cup2key=16:M3uyQGWqHGxlwV5fzb2ZHlLbCv3w_FZFF4IuxxBFqQs&cup2hreq=ee6c90adee7b715012f16a4fa1b30f9bad432335c86f5f45a928ac183f0b1066,478,0,168
+0,0,android.clients.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,ecs.office.com:443,,"Connection reset
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1198,0,0,0,null,0,0,0
+0,0,login.live.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Connection reset
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1507,0,0,0,null,0,0,0
+0,0,safebrowsing.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,login.live.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1784703484783,182,/generate_204-11,204,No Content,,,true,,146,319,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,140
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,graph.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,beacons2.gvt2.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,clientservices.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,clientservices.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,login.live.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,update.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,android.clients.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+1784703509832,108,/generate_204-12,204,No Content,,,true,,146,337,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,83
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,optimizationguide-pa.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,safebrowsing.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,update.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,mtalk.google.com:5228,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,config.edge.skype.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,optimizationguide-pa.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,translate.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,tools.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,android.clients.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,optimizationguide-pa.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,safebrowsing.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+1784703539477,143,/generate_204-13,204,No Content,,,true,,146,337,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,126
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,optimizationguide-pa.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1775,0,0,0,null,0,0,0
+0,0,safebrowsing.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,petstore.octoperf.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mtalk.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,clientservices.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,update.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1784703563118,660,/service/update2/json?cup2key=16:Fd2HH9uKLVgnbj8ADJa_j38R1i0zuJHJjq2pDjY8DJw&cup2hreq=e7e8912b04e7526da4f6a7a5f295543bf553710abdeb031c22a1f04273add380-14,200,OK,,text,true,,2845,9306,0,0,http://update.googleapis.com/service/update2/json?cup2key=16:Fd2HH9uKLVgnbj8ADJa_j38R1i0zuJHJjq2pDjY8DJw&cup2hreq=e7e8912b04e7526da4f6a7a5f295543bf553710abdeb031c22a1f04273add380,658,0,349
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,clients4.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,android.clients.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,assets.msn.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mtalk.google.com:5228,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,self.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,www.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1784704416832,982,/actions/Catalog.action-15,200,,,text,true,,5195,740,0,0,https://petstore.octoperf.com/actions/Catalog.action,976,0,769
+1784704422801,363,/domainreliability/upload-16,200,OK,,text,true,,806,694,0,0,https://beacons.gcp.gvt2.com/domainreliability/upload,363,0,142
+1784704426567,16,/_version_/config.json-19,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: inputsuggestions.msdxcdn.microsoft.com,,text,false,,1870,0,0,0,https://inputsuggestions.msdxcdn.microsoft.com/_version_/config.json,0,0,16
+1784704426565,18,/_version_/version.json-18,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (inputsuggestions.msdxcdn.microsoft.com),,text,false,,2154,0,0,0,https://inputsuggestions.msdxcdn.microsoft.com/_version_/version.json,0,0,18
+1784704426456,297,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgAyEGbNZb66Z6aims5yRs3mgtGzICIAU=-17,200,OK,,text,true,,502,564,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgAyEGbNZb66Z6aims5yRs3mgtGzICIAU=?alt=proto,297,0,170
+1784704429175,801,/actions/Account.action-20,302,,,,true,,225,819,0,0,https://petstore.octoperf.com/actions/Account.action?signoff=,801,0,612
+1784704429992,820,/actions/Catalog.action-21,200,,,text,true,,5043,810,0,0,https://petstore.octoperf.com/actions/Catalog.action,820,0,614
+1784704431955,803,/actions/Account.action-22,200,,,text,true,,4090,822,0,0,https://petstore.octoperf.com/actions/Account.action?signonForm=,802,0,597
+1784704432840,327,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSPwk8GLxUJUMd8BIPDeeNQA4qCAgDEAEYASAAEg0NzkFMeioGEAIYAiAFIZLeM6wNyd_2KehjULWgQFlPMgIgAhIuCd-HvMqPGywPEg0NAo_7aCoGEAUYASAHIYVb3TTLxebiKaznJGzeaC0bMgIgBQ==-23,200,OK,,text,true,,563,652,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSPwk8GLxUJUMd8BIPDeeNQA4qCAgDEAEYASAAEg0NzkFMeioGEAIYAiAFIZLeM6wNyd_2KehjULWgQFlPMgIgAhIuCd-HvMqPGywPEg0NAo_7aCoGEAUYASAHIYVb3TTLxebiKaznJGzeaC0bMgIgBQ==?alt=proto,327,0,162
+1784704441569,814,/actions/Account.action-24,302,,,,true,,225,1191,0,0,https://petstore.octoperf.com/actions/Account.action,814,0,609
+1784704442401,803,/actions/Catalog.action-25,200,,,text,true,,5195,848,0,0,https://petstore.octoperf.com/actions/Catalog.action,802,0,597
+1784704449696,880,/actions/Catalog.action-26,200,,,text,true,,3853,840,0,0,https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&categoryId=CATS,879,0,675
+1784704456384,747,/actions/Catalog.action-27,200,,,text,true,,4297,873,0,0,https://petstore.octoperf.com/actions/Catalog.action?viewProduct=&productId=FL-DSH-01,745,0,542
+1784704464392,829,/actions/Cart.action-28,200,,,text,true,,4863,876,0,0,https://petstore.octoperf.com/actions/Cart.action?addItemToCart=&workingItemId=EST-14,828,0,624
+1784704465301,298,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgAyHdxkNw1VL_Iyms5yRs3mgtGzICIAUSLglog58XClb1vhINDfD7PY0qBhAFGAEgAyHdxkNw1VL_Iyms5yRs3mgtGzICIAI=-29,200,OK,,text,true,,518,628,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLgnfh7zKjxssDxINDQKP-2gqBhAFGAEgAyHdxkNw1VL_Iyms5yRs3mgtGzICIAUSLglog58XClb1vhINDfD7PY0qBhAFGAEgAyHdxkNw1VL_Iyms5yRs3mgtGzICIAI=?alt=proto,297,0,128
+1784704472414,795,/actions/Order.action-30,200,,,text,true,,5625,855,0,0,https://petstore.octoperf.com/actions/Order.action?newOrderForm=,794,0,588
+1784704480699,804,/actions/Order.action-31,200,,,text,true,,4766,1517,0,0,https://petstore.octoperf.com/actions/Order.action,803,0,559
+1784704487728,840,/actions/Order.action-32,200,,,text,true,,5461,831,0,0,https://petstore.octoperf.com/actions/Order.action?newOrder=&confirmed=true,840,0,635
+1784704489655,860,/actions/Catalog.action-33,200,,,text,true,,5195,833,0,0,https://petstore.octoperf.com/actions/Catalog.action,859,0,654
+1784704492035,839,/actions/Account.action-34,302,,,,true,,225,819,0,0,https://petstore.octoperf.com/actions/Account.action?signoff=,839,0,629
+1784704492889,1210,/actions/Catalog.action-35,200,,,text,true,,5043,810,0,0,https://petstore.octoperf.com/actions/Catalog.action,1209,0,902

@@ -1,0 +1,145 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1785147649744,715,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2410,667,3,3,null,0,5,308
+1785147649748,715,/-83,200,OK,BlazeDemoThread Group 1-1,text,true,,2410,667,3,3,https://www.blazedemo.com/,715,0,308
+1785147650079,586,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2203,667,3,3,null,0,3,177
+1785147650082,586,/-83,200,OK,BlazeDemoThread Group 1-2,text,true,,2203,667,3,3,https://www.blazedemo.com/,585,0,177
+1785147650465,407,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,,2320,906,3,3,null,0,6,0
+1785147650465,407,/reserve.php-103,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2320,906,3,3,https://www.blazedemo.com/reserve.php,407,0,0
+1785147650411,562,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2182,667,3,3,null,0,3,153
+1785147650414,562,/-83,200,OK,BlazeDemoThread Group 1-3,text,true,,2182,667,3,3,https://www.blazedemo.com/,561,0,153
+1785147650668,408,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,,2455,906,3,3,null,0,5,0
+1785147650669,408,/reserve.php-103,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2455,906,3,3,https://www.blazedemo.com/reserve.php,408,0,0
+1785147650977,407,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,,2372,906,3,3,null,0,4,0
+1785147650977,407,/reserve.php-103,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2372,906,3,3,https://www.blazedemo.com/reserve.php,407,0,0
+1785147650878,631,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2477,947,3,3,null,0,0,0
+1785147650878,631,/purchase.php-105,200,OK,BlazeDemoThread Group 1-1,text,true,,2477,947,3,3,https://www.blazedemo.com/purchase.php,507,0,0
+1785147651081,726,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2681,947,3,3,null,0,0,0
+1785147651081,726,/purchase.php-105,200,OK,BlazeDemoThread Group 1-2,text,true,,2681,947,3,3,https://www.blazedemo.com/purchase.php,723,0,0
+1785147651388,508,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2640,947,3,3,null,0,0,0
+1785147651388,508,/purchase.php-105,200,OK,BlazeDemoThread Group 1-3,text,true,,2640,947,3,3,https://www.blazedemo.com/purchase.php,508,0,0
+1785147651509,402,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2372,1060,3,3,null,0,0,0
+1785147651509,402,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-1,text,true,,2372,1060,3,3,https://www.blazedemo.com/confirmation.php,401,0,0
+1785147651896,745,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2445,1060,2,2,null,0,1,0
+1785147651897,745,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-3,text,true,,2445,1060,2,2,https://www.blazedemo.com/confirmation.php,745,0,0
+1785147651808,912,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2375,1060,1,1,null,0,0,0
+1785147651808,912,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-2,text,true,,2375,1060,1,1,https://www.blazedemo.com/confirmation.php,627,0,0
+1785147677783,737,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2325,667,3,3,null,0,6,122
+1785147677787,737,/-83,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2325,667,3,3,https://www.blazedemo.com/,736,0,122
+1785147678117,608,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2301,667,3,3,null,0,4,198
+1785147678119,608,/-83,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2301,667,3,3,https://www.blazedemo.com/,607,0,198
+1785147678528,608,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2391,906,3,3,null,0,3,0
+1785147678528,608,/reserve.php-103,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2391,906,3,3,https://www.blazedemo.com/reserve.php,607,0,0
+1785147678448,718,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2178,667,3,3,null,0,3,175
+1785147678450,718,/-83,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2178,667,3,3,https://www.blazedemo.com/,717,0,175
+1785147678730,509,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2393,906,3,3,null,0,3,0
+1785147678731,509,/reserve.php-103,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2393,906,3,3,https://www.blazedemo.com/reserve.php,509,0,0
+1785147679140,712,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2509,947,3,3,null,0,2,0
+1785147679140,712,/purchase.php-105,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2509,947,3,3,https://www.blazedemo.com/purchase.php,712,0,0
+1785147679170,685,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2405,906,3,3,null,0,3,0
+1785147679170,685,/reserve.php-103,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2405,906,3,3,https://www.blazedemo.com/reserve.php,683,0,0
+1785147679243,629,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2497,947,3,3,null,0,1,0
+1785147679243,629,/purchase.php-105,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2497,947,3,3,https://www.blazedemo.com/purchase.php,624,0,0
+1785147679855,428,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2301,1060,3,3,null,0,2,0
+1785147679855,428,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2301,1060,3,3,https://www.blazedemo.com/confirmation.php,425,0,0
+1785147679875,796,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2322,1060,2,2,null,0,1,0
+1785147679875,796,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2322,1060,2,2,https://www.blazedemo.com/confirmation.php,696,0,0
+1785147679859,1119,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2695,947,1,1,null,0,2,0
+1785147679859,1119,/purchase.php-105,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2695,947,1,1,https://www.blazedemo.com/purchase.php,711,0,0
+1785147680981,408,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2406,1060,1,1,null,0,2,0
+1785147680982,408,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2406,1060,1,1,https://www.blazedemo.com/confirmation.php,408,0,0
+1785150631750,819,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2309,667,3,3,null,0,19,413
+1785150631764,819,/-83,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2309,667,3,3,https://www.blazedemo.com/,819,0,413
+1785150632081,807,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2255,667,3,3,null,0,3,193
+1785150632083,807,/-83,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2255,667,3,3,https://www.blazedemo.com/,806,0,193
+1785150632589,404,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2363,906,3,3,null,0,4,0
+1785150632589,404,/reserve.php-103,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2363,906,3,3,https://www.blazedemo.com/reserve.php,404,0,0
+1785150632415,780,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2186,667,3,3,null,0,4,291
+1785150632417,780,/-83,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2186,667,3,3,https://www.blazedemo.com/,780,0,291
+1785150632892,509,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2379,906,3,3,null,0,3,0
+1785150632893,509,/reserve.php-103,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2379,906,3,3,https://www.blazedemo.com/reserve.php,508,0,0
+1785150632998,507,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2642,947,3,3,null,0,1,0
+1785150632998,507,/purchase.php-105,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2642,947,3,3,https://www.blazedemo.com/purchase.php,506,0,0
+1785150633200,406,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2274,906,3,3,null,0,3,0
+1785150633200,406,/reserve.php-103,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2274,906,3,3,https://www.blazedemo.com/reserve.php,406,0,0
+1785150633405,407,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2613,947,3,3,null,0,1,0
+1785150633405,407,/purchase.php-105,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2613,947,3,3,https://www.blazedemo.com/purchase.php,407,0,0
+1785150633506,509,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2434,1060,3,3,null,0,3,0
+1785150633507,509,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2434,1060,3,3,https://www.blazedemo.com/confirmation.php,509,0,0
+1785150633814,407,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2323,1060,2,2,null,0,1,0
+1785150633814,407,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2323,1060,2,2,https://www.blazedemo.com/confirmation.php,406,0,0
+1785150633610,713,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2472,947,1,1,null,0,1,0
+1785150633610,713,/purchase.php-105,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2472,947,1,1,https://www.blazedemo.com/purchase.php,407,0,0
+1785150634325,514,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2471,1060,1,1,null,0,1,0
+1785150634325,514,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2471,1060,1,1,https://www.blazedemo.com/confirmation.php,513,0,0
+1785150655430,703,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2353,667,3,3,null,0,4,193
+1785150655434,703,/-83,200,OK,BlazeDemoThread Group 1-1,text,true,,2353,667,3,3,https://www.blazedemo.com/,703,0,193
+1785150655765,779,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2184,667,3,3,null,0,3,166
+1785150655767,779,/-83,200,OK,BlazeDemoThread Group 1-2,text,true,,2184,667,3,3,https://www.blazedemo.com/,779,0,166
+1785150656096,551,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2211,667,3,3,null,0,3,141
+1785150656098,551,/-83,200,OK,BlazeDemoThread Group 1-3,text,true,,2211,667,3,3,https://www.blazedemo.com/,551,0,141
+1785150656138,613,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2355,906,3,3,null,0,2,0
+1785150656138,613,/reserve.php-103,200,OK,BlazeDemoThread Group 1-1,text,true,,2355,906,3,3,https://www.blazedemo.com/reserve.php,613,0,0
+1785150656547,409,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2438,906,3,3,null,0,2,0
+1785150656547,409,/reserve.php-103,200,OK,BlazeDemoThread Group 1-2,text,true,,2438,906,3,3,https://www.blazedemo.com/reserve.php,409,0,0
+1785150656650,409,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2382,906,3,3,null,0,1,0
+1785150656650,409,/reserve.php-103,200,OK,BlazeDemoThread Group 1-3,text,true,,2382,906,3,3,https://www.blazedemo.com/reserve.php,408,0,0
+1785150656753,408,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2499,947,3,3,null,0,1,0
+1785150656753,408,/purchase.php-105,200,OK,BlazeDemoThread Group 1-1,text,true,,2499,947,3,3,https://www.blazedemo.com/purchase.php,408,0,0
+1785150656958,408,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2482,947,3,3,null,0,0,0
+1785150656958,408,/purchase.php-105,200,OK,BlazeDemoThread Group 1-2,text,true,,2482,947,3,3,https://www.blazedemo.com/purchase.php,407,0,0
+1785150657061,407,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2607,947,3,3,null,0,0,0
+1785150657061,407,/purchase.php-105,200,OK,BlazeDemoThread Group 1-3,text,true,,2607,947,3,3,https://www.blazedemo.com/purchase.php,407,0,0
+1785150657162,408,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2383,1060,3,3,null,0,0,0
+1785150657162,408,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-1,text,true,,2383,1060,3,3,https://www.blazedemo.com/confirmation.php,407,0,0
+1785150657468,437,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2467,1060,2,2,null,0,1,0
+1785150657469,437,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-3,text,true,,2467,1060,2,2,https://www.blazedemo.com/confirmation.php,435,0,0
+1785150657366,729,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2485,1060,1,1,null,0,1,0
+1785150657367,729,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-2,text,true,,2485,1060,1,1,https://www.blazedemo.com/confirmation.php,729,0,0
+1785150670155,621,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2280,667,2,2,null,0,4,216
+1785150670159,621,/-83,200,OK,BlazeDemoThread Group 1-1,text,true,,2280,667,2,2,https://www.blazedemo.com/,620,0,216
+1785150670492,593,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2238,667,3,3,null,0,3,185
+1785150670494,593,/-83,200,OK,BlazeDemoThread Group 1-2,text,true,,2238,667,3,3,https://www.blazedemo.com/,592,0,185
+1785150670780,407,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2490,906,3,3,null,0,4,0
+1785150670781,407,/reserve.php-103,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2490,906,3,3,https://www.blazedemo.com/reserve.php,407,0,0
+1785150670820,674,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2348,667,3,3,null,0,2,163
+1785150670822,674,/-83,200,OK,BlazeDemoThread Group 1-3,text,true,,2348,667,3,3,https://www.blazedemo.com/,674,0,163
+1785150671088,636,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2292,906,3,3,null,0,2,0
+1785150671088,636,/reserve.php-103,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2292,906,3,3,https://www.blazedemo.com/reserve.php,409,0,0
+1785150671192,719,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2459,947,3,3,null,0,0,0
+1785150671192,719,/purchase.php-105,200,OK,BlazeDemoThread Group 1-1,text,true,,2459,947,3,3,https://www.blazedemo.com/purchase.php,719,0,0
+1785150671496,614,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2259,906,3,3,null,0,3,0
+1785150671497,614,/reserve.php-103,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2259,906,3,3,https://www.blazedemo.com/reserve.php,614,0,0
+1785150671727,620,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2694,947,3,3,null,0,0,0
+1785150671727,620,/purchase.php-105,200,OK,BlazeDemoThread Group 1-2,text,true,,2694,947,3,3,https://www.blazedemo.com/purchase.php,618,0,0
+1785150672114,411,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2501,947,3,3,null,0,0,0
+1785150672114,411,/purchase.php-105,200,OK,BlazeDemoThread Group 1-3,text,true,,2501,947,3,3,https://www.blazedemo.com/purchase.php,411,0,0
+1785150671912,614,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2355,1060,3,3,null,0,0,0
+1785150671912,614,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-1,text,true,,2355,1060,3,3,https://www.blazedemo.com/confirmation.php,611,0,0
+1785150672348,378,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2306,1060,2,2,null,0,0,0
+1785150672348,378,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-2,text,true,,2306,1060,2,2,https://www.blazedemo.com/confirmation.php,377,0,0
+1785150672526,608,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2333,1060,1,1,null,0,1,0
+1785150672526,608,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-3,text,true,,2333,1060,1,1,https://www.blazedemo.com/confirmation.php,608,0,0
+1785152182710,1406,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2344,667,3,3,null,0,2,181
+1785152182712,1406,/-83,200,OK,BlazeDemoThread Group 1-2,text,true,,2344,667,3,3,https://www.blazedemo.com/,1405,0,181
+1785152183041,1278,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2244,667,3,3,null,0,2,265
+1785152183043,1278,/-83,200,OK,BlazeDemoThread Group 1-3,text,true,,2244,667,3,3,https://www.blazedemo.com/,1278,0,265
+1785152182377,2156,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2343,667,3,3,null,0,4,747
+1785152182381,2156,/-83,200,OK,BlazeDemoThread Group 1-1,text,true,,2343,667,3,3,https://www.blazedemo.com/,2154,0,747
+1785152184118,1022,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2278,906,3,3,null,0,2,0
+1785152184118,1022,/reserve.php-103,200,OK,BlazeDemoThread Group 1-2,text,true,,2278,906,3,3,https://www.blazedemo.com/reserve.php,1022,0,0
+1785152184322,921,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2499,906,3,3,null,0,1,0
+1785152184322,921,/reserve.php-103,200,OK,BlazeDemoThread Group 1-3,text,true,,2499,906,3,3,https://www.blazedemo.com/reserve.php,921,0,0
+1785152184536,1014,TC_02_DestinationandDepature,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2479,906,3,3,null,0,1,0
+1785152184536,1014,/reserve.php-103,200,OK,BlazeDemoThread Group 1-1,text,true,,2479,906,3,3,https://www.blazedemo.com/reserve.php,1014,0,0
+1785152185142,1659,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-2,,false,Cost not found.,2683,947,3,3,null,0,2,0
+1785152185143,1659,/purchase.php-105,200,OK,BlazeDemoThread Group 1-2,text,false,Cost not found.,2683,947,3,3,https://www.blazedemo.com/purchase.php,1655,0,0
+1785152185551,1455,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-1,,false,Cost not found.,2694,947,3,3,null,0,2,0
+1785152185552,1455,/purchase.php-105,200,OK,BlazeDemoThread Group 1-1,text,false,Cost not found.,2694,947,3,3,https://www.blazedemo.com/purchase.php,1451,0,0
+1785152185244,2360,TC_03_FindFlights,200,"Number of samples in transaction : 1, number of failing samples : 1",BlazeDemoThread Group 1-3,,false,Cost not found.,2549,947,3,3,null,0,2,0
+1785152185245,2360,/purchase.php-105,200,OK,BlazeDemoThread Group 1-3,text,false,Cost not found.,2549,947,3,3,https://www.blazedemo.com/purchase.php,2356,0,0
+1785152187607,504,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-3,,true,,2348,1060,3,3,null,0,1,0
+1785152187607,504,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-3,text,true,,2348,1060,3,3,https://www.blazedemo.com/confirmation.php,503,0,0
+1785152186804,1827,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-2,,true,,2488,1060,2,2,null,0,0,0
+1785152186804,1827,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-2,text,true,,2488,1060,2,2,https://www.blazedemo.com/confirmation.php,1409,0,0
+1785152187009,2154,TC_04_Details,200,"Number of samples in transaction : 1, number of failing samples : 0",BlazeDemoThread Group 1-1,,true,,2351,1060,1,1,null,0,1,0
+1785152187009,2154,/confirmation.php-116,200,OK,BlazeDemoThread Group 1-1,text,true,,2351,1060,1,1,https://www.blazedemo.com/confirmation.php,1716,0,0

@@ -1,0 +1,407 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784625825746,1284,/OneCollector/1.0/-1,400,Exception while decoding the payload,,text,false,,551,4074,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,1283,0,695
+1784625829349,257,/search/warmup.html-2,200,OK,,text,true,,1871,880,0,0,https://www.google.com/search/warmup.html,257,0,128
+1784625834578,386,/mouse-gesture/config.json-3,200,OK,,text,true,,832,389,0,0,https://edge-consumer-static.azureedge.net/mouse-gesture/config.json,385,0,345
+1784625835101,562,/profileb2/v2.0/me/V1Profile-4,200,OK,,text,true,,5498,1865,0,0,https://substrate.office.com/profileb2/v2.0/me/V1Profile,560,0,227
+1784625835597,354,/profileb2/v2.0/me/Profile-6,200,OK,,text,true,,6153,1863,0,0,https://substrate.office.com/profileb2/v2.0/me/Profile,352,0,73
+1784625835649,591,/extensionwebstorebase/v1/crx-7,200,OK,,text,true,,924,2286,0,0,https://edge.microsoft.com/extensionwebstorebase/v1/crx,590,0,300
+1784625835583,1263,/OneCollector/1.0/-5,400,Exception while decoding the payload,,text,false,,551,4074,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,1262,0,664
+1784625835995,1490,/imageb2/v1.0/me/image/$value-8,404,Not Found,,text,false,,1299,1782,0,0,https://substrate.office.com/imageb2/v1.0/me/image/$value,1487,0,1194
+1784625842652,2097,/-9,200,OK,,text,true,,46264,678,0,0,https://ecommerce-playground.lambdatest.io/,1855,0,1118
+1784625846885,11,/_version_/config.json-15,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (inputsuggestions.msdxcdn.microsoft.com),,text,false,,2154,0,0,0,https://inputsuggestions.msdxcdn.microsoft.com/_version_/config.json,0,0,11
+1784625846885,11,/_version_/version.json-16,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: inputsuggestions.msdxcdn.microsoft.com,,text,false,,1870,0,0,0,https://inputsuggestions.msdxcdn.microsoft.com/_version_/version.json,0,0,11
+1784625850528,3850,/edge/ntp-17,200,OK,,text,true,,41414,8128,0,0,https://ntp.msn.com/edge/ntp?locale=en-US&title=New+tab&dsp=1&sp=Bing&feed_dis=always&en_widget_reg=false&startpage=1&PC=HCTS&prerender=1,3828,0,3637
+1784625854932,53,"/service/news/feed/pages/rubyfeed?User=m-17B6C7639014625B0DD1D35191B96395&activityId=6a5f3abf-44bc-4b8a-8019-eb2f53fd2d9b&apikey=1hYoJsIRvPEnSkk0hlnJF2092mHqiz7xFenIFKa9uc&apptype=edgeChromium&audienceMode=adult&caller=bgtask&clientTimeStamp=2026-07-21T14%3A54%3A14.891%2B05%3A30&clientUtcOffset=330&cm=en-in&column=c1&contentType=article,video,slideshow,webcontent&dhp=1&dprValue=1&duotone=true&it=app&memory=16&newsSkip=0&newsTop=48&ocid=rubyntp&pgname=ruby&pgtype=dhp&prerender=1&scn=APP_ANON&timeOut=2000&uxmode=ruby&vpSize=597x787&wposchema=byregion-21",200,OK,,text,true,,2648,1076,0,0,"https://assets.msn.com/service/news/feed/pages/rubyfeed?User=m-17B6C7639014625B0DD1D35191B96395&activityId=6a5f3abf-44bc-4b8a-8019-eb2f53fd2d9b&apikey=1hYoJsIRvPEnSkk0hlnJF2092mHqiz7xFenIFKa9uc&apptype=edgeChromium&audienceMode=adult&caller=bgtask&clientTimeStamp=2026-07-21T14%3A54%3A14.891%2B05%3A30&clientUtcOffset=330&cm=en-in&column=c1&contentType=article,video,slideshow,webcontent&dhp=1&dprValue=1&duotone=true&it=app&memory=16&newsSkip=0&newsTop=48&ocid=rubyntp&pgname=ruby&pgtype=dhp&prerender=1&scn=APP_ANON&timeOut=2000&uxmode=ruby&vpSize=597x787&wposchema=byregion",52,0,33
+1784625854993,777,/service/news/feed/pages/rubyfeed-22,200,OK,,text,true,,77358,7119,0,0,https://assets.msn.com/service/news/feed/pages/rubyfeed?User=m-17B6C7639014625B0DD1D35191B96395&activityId=6a5f3abf-44bc-4b8a-8019-eb2f53fd2d9b&apikey=1hYoJsIRvPEnSkk0hlnJF2092mHqiz7xFenIFKa9uc&apptype=edgeChromium&audienceMode=adult&caller=bgtask&clientTimeStamp=2026-07-21T14%3A54%3A14.891%2B05%3A30&clientUtcOffset=330&cm=en-in&column=c1&contentType=article%2Cvideo%2Cslideshow%2Cwebcontent&dhp=1&dprValue=1&duotone=true&it=app&memory=16&newsSkip=0&newsTop=48&ocid=rubyntp&pgname=ruby&pgtype=dhp&prerender=1&scn=APP_ANON&timeOut=2000&uxmode=ruby&vpSize=597x787&wposchema=byregion,776,0,31
+1784625856869,48,/edge/ntp/service-worker.js-23,304,Not Modified,,text,true,,953,8048,0,0,https://ntp.msn.com/edge/ntp/service-worker.js?bundlevariant=ruby&bundles=latest&riverAgeMinutes=2880&navAgeMinutes=2880&networkTimeoutSeconds=5&bgTaskNetworkTimeoutSeconds=8&enableNetworkFirst=true&enableEmptySectionRoute=true&enableNavPreload=true&enableStaticAdsRouting=true,0,0,34
+1784625864373,510,/componentupdater/api/v1/update?cup2key=7:IGJNCxLlWTm9Hd4FZbkhDCTBhzXwZmT6lF1KRCei71s&cup2hreq=77108f51203217ab1a6c6e808ad406fb08695d361c42fad4973901097e46dbad-27,200,OK,,text,true,,2168,18528,0,0,https://edge.microsoft.com/componentupdater/api/v1/update?cup2key=7:IGJNCxLlWTm9Hd4FZbkhDCTBhzXwZmT6lF1KRCei71s&cup2hreq=77108f51203217ab1a6c6e808ad406fb08695d361c42fad4973901097e46dbad,510,0,138
+1784625861421,3601,/dapi/me-26,200,OK,,text,true,,19184,2529,0,0,https://prod.rewardsplatform.microsoft.com/dapi/me?channel=edge&options=Profile%2CPromotions%2CRebates,3391,0,3092
+1784625864793,231,/css2-28,200,OK,,text,true,,1850,829,0,0,https://fonts.googleapis.com/css2?family=Nunito+Sans%3Awght%40300%3B400%3B600%3B700%3B900&display=swap,229,0,147
+1784625858534,7159,/OneCollector/1.0/-25,400,Exception while decoding the payload,,text,false,,551,4275,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,7159,0,6621
+1784625865160,733,/th-29,200,OK,,bin,true,,20943,3102,0,0,https://th.bing.com/th?id=ORMS.c3ebc4cf92e3dbd524452fdfd3f9e33b&pid=Wdp&w=312&h=196&qlt=90&c=1&rs=1&dpr=1&p=0,732,0,238
+1784625866282,202,/th-32,200,OK,,bin,true,,2275,3105,0,0,https://www.bing.com/th?id=OCGE.9pfv0gvk3xh9_v5_main&pid=uxf&rf=hubstream_fallback.jpg&w=20&h=20&qlt=90&c=1&rs=1,202,0,172
+1784625868492,175,/th-34,200,OK,,bin,true,,30688,3102,0,0,https://th.bing.com/th?id=ORMS.44d614564dbdc1160d6bc2da783f0d5d&pid=Wdp&w=312&h=196&qlt=90&c=1&rs=1&dpr=1&p=0,150,0,112
+1784625868503,179,/tenant/amp/entityid/AA1QP8bn.img-36,200,OK,,bin,true,,1407,756,0,0,https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1QP8bn.img?w=16&h=16&q=100&m=6&f=png&u=t,178,0,171
+1784625868808,256,/service/segments/recoitems/weather-39,200,OK,,text,true,,8957,7177,0,0,https://assets.msn.com/service/segments/recoitems/weather?apikey=UhJ4G66OjyLbn9mXARgajXLiLw6V75sHnfpU60aJBB&activityId=6a5f3abf-44bc-4b8a-8019-eb2f53fd2d9b&ocid=weather-peregrine&cm=en-in&it=app&user=m-17B6C7639014625B0DD1D35191B96395&scn=APP_ANON&appId=4de6fc9f-3262-47bf-9c99-e189a8234fa2&wrapodata=false&includemapsmetadata=true&cuthour=true&distanceinkm=0&regionDataCount=20&orderby=distance&days=5&pageOcid=anaheim-dhp-peregrine&source=undefined_csr&fdhead=prg-1sw-wxncvf%2Cprg-1sw-wxtrlog%2Cprg-1sw-wxtrlogp%2C1s-wxrb-dpsc-r%2CPRG-1SW-WXWPDEL%2CPRG-1SW-WXWPDS%2CPRG-1SW-WXWPTLI%2Cprg-1sw-wxaqif%2Cprg-1sw-wxaqifct%2Cprg-1sw-weacopilot&contentcount=3&region=in&market=en-in&locale=en-in,256,0,23
+1784625872963,1068,/OneCollector/1.0/-46,400,Exception while decoding the payload,,text,false,,551,4304,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,1068,0,562
+1784625873961,1108,/index.php-47,302,Found,,text,true,,307,847,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,1108,0,785
+1784625875083,1355,/index.php-48,200,An established connection was aborted by the software in your host machine,,text,false,,21032,845,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,1353,0,710
+1784625875512,1082,/index.php-49,302,Found,,text,true,,307,847,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,1082,0,771
+1784625876624,1405,/index.php-50,200,OK,,text,true,,21032,845,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,1403,0,734
+1784625881981,1521,/OneCollector/1.0/-52,400,Exception while decoding the payload,,text,false,,551,4304,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,1519,0,507
+1784625889123,21,/204-56,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,15
+1784625889748,974,/ISteamDirectory/GetCMListForConnect/v0001/-57,200,OK,,text,true,,5412,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=3,973,0,157
+1784625891246,244,/cmping/-61,200,OK,,,true,,194,233,0,0,https://ext1-bom2.steamserver.net:27032/cmping/,244,0,198
+1784625891620,181,/cmping/-62,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27032/cmping/,181,0,138
+0,0,ext2-bom2.steamserver.net:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,ext2-bom2.steamserver.net:27031,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784625890100,1905,/OneCollector/1.0/-58,400,Exception while decoding the payload,,text,false,,551,4304,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,1904,0,625
+1784625892379,301,/cmping/-63,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27019/cmping/,301,0,194
+1784625892379,301,/cmping/-64,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27020/cmping/,301,0,195
+0,0,ext1-maa2.steamserver.net:27024,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,ext1-maa2.steamserver.net:443,,"Connection reset
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1198,0,0,0,null,0,0,0
+1784625893177,312,/cmping/-65,200,OK,,,true,,314,227,0,0,https://cmp2-sgp1.steamserver.net/cmping/,312,0,213
+1784625893537,34,/tenant/amp/entityid/AA1T1YLp.img-66,200,OK,,bin,true,,2231,706,0,0,https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1T1YLp.img?w=16&h=16&q=100&m=6&f=png&u=t,34,0,26
+1784625893556,345,/cmping/-67,200,Connection reset by peer,,,false,,314,233,0,0,https://cmp3-hkg1.steamserver.net:27018/cmping/,345,0,244
+1784625894058,187,/cmsocket/-69,400,Bad Request,,text,false,,320,327,0,0,https://ext1-bom2.steamserver.net:27032/cmsocket/,186,0,154
+1784625894905,23,/204-73,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,14
+1784625894662,277,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgnYCYFQqDrfpxIRDWdns_4qChABGAEgBCgEOAQhzpXYOa-IsEgpUQm6BxWbxEYyAiAFEkUJyt_GBMVc9aISEQ14bxIZKgoIAxAFGAEgADgAEhENzkFMeioKCAYQAhgCIAQ4BCGpdbguxuUHSykc-KW6ppdgPTICIAI=-72,200,OK,,text,true,,560,664,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgnYCYFQqDrfpxIRDWdns_4qChABGAEgBCgEOAQhzpXYOa-IsEgpUQm6BxWbxEYyAiAFEkUJyt_GBMVc9aISEQ14bxIZKgoIAxAFGAEgADgAEhENzkFMeioKCAYQAhgCIAQ4BCGpdbguxuUHSykc-KW6ppdgPTICIAI=?alt=proto,277,0,159
+1784625894655,1444,/index.php-71,200,OK,,text,true,,20995,878,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Fforgotten,1443,0,777
+0,0,web.whatsapp.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,use.fontawesome.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784625897157,469,/sw.js-76,200,OK,,text,true,,8480,897,0,0,https://web.whatsapp.com/sw.js?osBuild=26200&windowsBuild=262501&launchContext=Launch&bridgeError=1&windowsBuildType=RELEASE&windows=1,452,0,175
+1784625897374,1237,/OneCollector/1.0/-77,400,Exception while decoding the payload,,text,false,,551,4304,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,1237,0,519
+1784625900213,341,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgmQodOOkWO17xIRDXhvEhkqCggDEAUYASAAOAAhzpXYOa-IsEgpUQm6BxWbxEYyAiABEjIJ2AmBUKg636cSEQ1nZ7P-KgoQARgBIAQoBDgEIc6V2DmviLBIKVEJugcVm8RGMgIgBQ==-78,200,OK,,text,true,,518,640,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgmQodOOkWO17xIRDXhvEhkqCggDEAUYASAAOAAhzpXYOa-IsEgpUQm6BxWbxEYyAiABEjIJ2AmBUKg636cSEQ1nZ7P-KgoQARgBIAQoBDgEIc6V2DmviLBIKVEJugcVm8RGMgIgBQ==?alt=proto,340,0,137
+0,0,ext2-par1.steamserver.net:27038,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784625904388,161,/ISteamDirectory/GetCMListForConnect/v0001/-80,200,OK,,text,true,,5475,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=3,160,0,111
+1784625904679,86,/cmping/-81,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27022/cmping/,86,0,62
+1784625904679,86,/cmping/-82,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27037/cmping/,86,0,59
+1784625904679,90,/cmping/-84,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27022/cmping/,90,0,64
+1784625904679,102,/cmping/-83,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27024/cmping/,102,0,73
+0,0,cmp1-tyo3.steamserver.net:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784625905214,128,/cmping/-85,200,OK,,,true,,194,227,0,0,https://ext2-maa2.steamserver.net/cmping/,128,0,105
+1784625905215,142,/cmping/-87,200,OK,,,true,,194,227,0,0,https://ext1-bom2.steamserver.net/cmping/,142,0,106
+1784625905214,254,/cmping/-86,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27019/cmping/,254,0,160
+1784625905214,254,/cmping/-88,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27020/cmping/,254,0,161
+1784625905992,346,/cmping/-89,200,OK,,,true,,314,233,0,0,https://cmp2-hkg1.steamserver.net:27019/cmping/,346,0,248
+1784625905992,346,/cmping/-90,200,OK,,,true,,314,233,0,0,https://cmp2-hkg1.steamserver.net:27025/cmping/,346,0,248
+1784625906864,139,/cmsocket/-91,400,Bad Request,,text,false,,320,327,0,0,https://ext2-bom2.steamserver.net:27022/cmsocket/,138,0,92
+1784625907590,19,/204-92,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,12
+1784625907656,1295,/index.php?route=account/login-93,302,Found,,text,true,,309,1502,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,1295,0,780
+1784625908960,2025,/index.php-95,200,OK,,text,true,,21339,902,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,2023,0,1412
+0,0,ext2-dxb1.steamserver.net:27023,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784625915116,196,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgnYCYFQqDrfpxIRDWdns_4qChABGAEgBCgEOAQhzpXYOa-IsEgpUQm6BxWbxEYyAiAF-99,200,OK,,text,true,,502,568,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgnYCYFQqDrfpxIRDWdns_4qChABGAEgBCgEOAQhzpXYOa-IsEgpUQm6BxWbxEYyAiAF?alt=proto,196,0,85
+0,0,cmp1-lhr1.steamserver.net:27020,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784625922872,1127,/index.php-101,200,OK,,text,true,,270,818,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=&filter_category_id=0&limit=5,1126,0,771
+1784625924225,298,/ISteamDirectory/GetCMListForConnect/v0001/-104,200,OK,,text,true,,5309,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=3,297,0,242
+1784625924588,97,/cmping/-106,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27025/cmping/,97,0,55
+1784625924591,94,/cmping/-107,200,OK,,,true,,194,233,0,0,https://ext1-maa2.steamserver.net:27025/cmping/,94,0,52
+1784625924591,111,/cmping/-109,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27021/cmping/,111,0,68
+1784625924591,111,/cmping/-108,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27036/cmping/,111,0,68
+1784625924813,155,/cmping/-111,200,OK,,,true,,194,227,0,0,https://ext2-maa2.steamserver.net/cmping/,155,0,123
+1784625924805,170,/cmping/-110,200,OK,,,true,,194,227,0,0,https://ext2-bom2.steamserver.net/cmping/,170,0,135
+1784625924816,188,/cmping/-112,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27020/cmping/,188,0,132
+1784625924816,197,/cmping/-113,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27018/cmping/,197,0,134
+1784625924009,1024,/index.php-103,200,OK,,text,true,,270,818,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=&filter_category_id=0&limit=5,1024,0,692
+1784625923989,1115,/index.php-102,200,OK,,text,true,,767,819,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=A&filter_category_id=0&limit=5,1114,0,712
+1784625925193,350,/cmping/-114,200,OK,,,true,,314,233,0,0,https://cmp3-hkg1.steamserver.net:27024/cmping/,350,0,226
+1784625924508,1093,/index.php-105,200,OK,,text,true,,660,821,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=App&filter_category_id=0&limit=5,1092,0,794
+1784625925668,339,/cmping/-121,200,OK,,,true,,314,233,0,0,https://cmp3-hkg1.steamserver.net:27021/cmping/,339,0,242
+1784625925699,416,/cmping/-122,200,Connection reset by peer,,,false,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27018/cmping/,416,0,311
+1784625926388,172,/cmsocket/-123,400,Bad Request,,text,false,,320,327,0,0,https://ext1-maa2.steamserver.net:27025/cmsocket/,172,0,135
+1784625925617,1105,/index.php-115,200,OK,,text,true,,660,822,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Appl&filter_category_id=0&limit=5,1105,0,749
+1784625927230,58,/204-126,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,28
+1784625927594,1005,/index.php-127,200,OK,,text,true,,660,823,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Apple&filter_category_id=0&limit=5,1004,0,698
+0,0,cmp2-tyo3.steamserver.net:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784625930154,1068,/index.php-128,200,OK,,text,true,,660,824,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Apple+&filter_category_id=0&limit=5,1067,0,761
+1784625931804,1108,/index.php-129,200,OK,,text,true,,660,825,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Apple+C&filter_category_id=0&limit=5,1107,0,800
+1784625932149,1121,/index.php-130,200,OK,,text,true,,660,826,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Apple+Ci&filter_category_id=0&limit=5,1120,0,762
+1784625932460,1122,/index.php-131,200,OK,,text,true,,660,827,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Apple+Cin&filter_category_id=0&limit=5,1122,0,813
+1784625932663,1049,/index.php-132,200,OK,,text,true,,660,828,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Apple+Cine&filter_category_id=0&limit=5,1048,0,760
+1784625933186,1057,/index.php-133,200,OK,,text,true,,660,830,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Apple+Cinema&filter_category_id=0&limit=5,1057,0,749
+1784625934748,1596,/index.php-134,200,OK,,text,true,,32846,897,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=Apple+Cinema,1594,0,774
+1784625941602,221,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgnYCYFQqDrfpxIRDWdns_4qChABGAEgBCgEOAQhzpXYOa-IsEgpUQm6BxWbxEYyAiAFEu0BCaQcDsmbKBEfEhEN4lP1CyoKEAQYAiAEKAQ4BBIRDSZ_BP8qChAGGAIgAigHOAcSEQ0X7vJVKgoQAxgBIAUoBTgFEhENZ2ez_ioKCAIQARgBIAM4BxINDS7W3YIqBhAEGAUgAxINDV2MD74qBggGGAUgABINDao3tw0qBggBGAUgBRINDYpnDS8qBggBGAUgABINDaxtkyYqBggAGAUgBRIRDeJT9QsqChAEGAIgBCgEOAQSEQ0mfwT_KgoQBhgCIAIoBzgHEhENF-7yVSoKEAMYASAFKAU4BSEsy-R-rxN0Ziksy-R-rxN0ZjIA-143,200,OK,,text,true,,582,888,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSMgnYCYFQqDrfpxIRDWdns_4qChABGAEgBCgEOAQhzpXYOa-IsEgpUQm6BxWbxEYyAiAFEu0BCaQcDsmbKBEfEhEN4lP1CyoKEAQYAiAEKAQ4BBIRDSZ_BP8qChAGGAIgAigHOAcSEQ0X7vJVKgoQAxgBIAUoBTgFEhENZ2ez_ioKCAIQARgBIAM4BxINDS7W3YIqBhAEGAUgAxINDV2MD74qBggGGAUgABINDao3tw0qBggBGAUgBRINDYpnDS8qBggBGAUgABINDaxtkyYqBggAGAUgBRIRDeJT9QsqChAEGAIgBCgEOAQSEQ0mfwT_KgoQBhgCIAIoBzgHEhENF-7yVSoKEAMYASAFKAU4BSEsy-R-rxN0Ziksy-R-rxN0ZjIA?alt=proto,221,0,89
+1784625956435,1822,/index.php-149,200,OK,,text,true,,45569,933,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=42&search=Apple+Cinema,1571,0,797
+1784625961805,190,/ISteamDirectory/GetCMListForConnect/v0001/-157,200,OK,,text,true,,5605,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=3,189,0,148
+1784625962124,83,/cmping/-159,200,OK,,,true,,194,233,0,0,https://ext1-maa2.steamserver.net:27038/cmping/,83,0,55
+1784625962125,82,/cmping/-161,200,OK,,,true,,194,233,0,0,https://ext1-maa2.steamserver.net:27029/cmping/,82,0,59
+1784625962124,87,/cmping/-158,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27037/cmping/,87,0,62
+1784625962124,116,/cmping/-160,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27035/cmping/,116,0,81
+1784625962336,84,/cmping/-163,200,OK,,,true,,194,227,0,0,https://ext1-maa2.steamserver.net/cmping/,84,0,60
+1784625962330,122,/cmping/-162,200,OK,,,true,,194,227,0,0,https://ext2-bom2.steamserver.net/cmping/,122,0,89
+1784625962336,164,/cmping/-164,200,OK,,,true,,314,227,0,0,https://cmp1-sgp1.steamserver.net/cmping/,164,0,113
+1784625962393,210,/cmping/-165,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27018/cmping/,210,0,110
+1784625962611,254,/cmping/-167,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27019/cmping/,254,0,156
+1784625962592,276,/cmping/-166,200,OK,,,true,,314,233,0,0,https://cmp3-hkg1.steamserver.net:27023/cmping/,276,0,183
+1784625962704,266,/cmping/-169,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27018/cmping/,266,0,166
+1784625962612,495,/cmping/-168,200,OK,,,true,,194,233,0,0,https://ext2-dxb1.steamserver.net:27029/cmping/,495,0,360
+1784625963328,128,/cmsocket/-170,400,Bad Request,,text,false,,320,327,0,0,https://ext1-maa2.steamserver.net:27029/cmsocket/,128,0,105
+1784625964128,11,/204-171,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,7
+1784625965388,194,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSawlVryj96C9W7BIRDZRU-s8qChADGAEgBSgFOAUSEQ14bxIZKgoQBRgBIAEoATgBEhENSUCvSSoKEAEYASAEKAQ4BBIRDcZosPwqChADGAcgAygDOAMhuoZ8v4NSsM4puoZ8v4NSsM4yAiAGEjIJ2AmBUKg636cSEQ1nZ7P-KgoQARgBIAQoBDgEIc6V2DmviLBIKVEJugcVm8RGMgIgBRJLCXJMPMeTZ5XSEhMNlFT6zyoMCAEQAxgBIAcoBzgHEhMNRX-DnyoMCAQQARgHIAIoAjgCIcCyjs5uv9cZKXpJIsJjCdxTMgQIAiAFEj8Jt3dNrev1GxsSDw2kPvRXKggQAxgCIAAoABIPDaQ-9FcqCBADGAIgACgAIa-18vUNHfS0KYNId8e60STyMgA=-175,200,OK,,text,true,,576,904,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSawlVryj96C9W7BIRDZRU-s8qChADGAEgBSgFOAUSEQ14bxIZKgoQBRgBIAEoATgBEhENSUCvSSoKEAEYASAEKAQ4BBIRDcZosPwqChADGAcgAygDOAMhuoZ8v4NSsM4puoZ8v4NSsM4yAiAGEjIJ2AmBUKg636cSEQ1nZ7P-KgoQARgBIAQoBDgEIc6V2DmviLBIKVEJugcVm8RGMgIgBRJLCXJMPMeTZ5XSEhMNlFT6zyoMCAEQAxgBIAcoBzgHEhMNRX-DnyoMCAQQARgHIAIoAjgCIcCyjs5uv9cZKXpJIsJjCdxTMgQIAiAFEj8Jt3dNrev1GxsSDw2kPvRXKggQAxgCIAAoABIPDaQ-9FcqCBADGAIgACgAIa-18vUNHfS0KYNId8e60STyMgA=?alt=proto,194,0,77
+1784625965386,249,/extensionrevocation/v1/threatListUpdates:fetch-174,200,OK,,text,true,,648,754,0,0,https://edge.microsoft.com/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTUwLjAuNDA3OC44MxobCAEQCBoNMTc4NDYxODU5MTk1NSIEIAEgAigEIgIIAQ%3D%3D&ct=application%2Fx-protobuf&key=d414dd4f9db345fa8003e32adc81b362,248,0,116
+1784625965260,954,/index.php-173,200,OK,,text,true,,343,799,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct%2Freview&product_id=42,954,0,676
+1784625972276,524,/extensiondiagnostic/v1/activitystatus-179,200,OK,,text,true,,890,480,0,0,https://edge.microsoft.com/extensiondiagnostic/v1/activitystatus?x=id%3Dajdpfmkffanmkhejnopjppegokpogffp%26v%3D3.17.0,523,0,215
+1784625973177,1263,/index.php?route=checkout/cart/add-180,200,OK,,text,true,,398,1076,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,1262,0,799
+1784625979709,182,/c2dm/register3-181,Non HTTP response code: java.lang.IllegalArgumentException,Non HTTP response message: Missing location header in redirect for POST https://android.clients.google.com/c2dm/register3 HTTP/1.1,,text,false,,486,0,0,0,https://android.clients.google.com/c2dm/register3,182,0,112
+1784625999409,1091,/index.php?route=checkout/cart/add-184,200,OK,,text,true,,398,1076,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,1090,0,782
+1784626007106,1539,/index.php-185,200,OK,,text,true,,32846,1029,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=Apple+Cinema,1535,0,762
+1784626049463,189,/cmsocket/-186,400,Bad Request,,text,false,,320,327,0,0,https://ext2-bom2.steamserver.net:27037/cmsocket/,189,0,143
+1784626050372,21,/204-187,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,10
+1784626056112,1734,/index.php-188,200,OK,,text,true,,46162,993,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=common%2Fhome,1477,0,759
+1784626059408,1017,/index.php-195,200,OK,,text,true,,270,912,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=&filter_category_id=0&limit=5,1016,0,741
+1784626061445,1034,/index.php-207,200,OK,,text,true,,270,912,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=&filter_category_id=0&limit=5,1033,0,752
+1784626062435,994,/index.php-214,200,OK,,text,true,,762,914,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Ma&filter_category_id=0&limit=5,993,0,680
+1784626062435,1016,/index.php-213,200,OK,,text,true,,770,913,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=M&filter_category_id=0&limit=5,1015,0,680
+1784626063338,963,/index.php-219,200,OK,,text,true,,695,916,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=MacB&filter_category_id=0&limit=5,963,0,662
+1784626062490,1961,/index.php-218,200,OK,,text,true,,709,915,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Mac&filter_category_id=0&limit=5,1961,0,1679
+1784626064320,1053,/index.php-225,200,OK,,text,true,,695,919,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=MacBook&filter_category_id=0&limit=5,1052,0,744
+1784626064316,1069,/index.php-224,200,OK,,text,true,,695,918,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=MacBoo&filter_category_id=0&limit=5,1068,0,748
+1784626064464,1011,/index.php-228,200,OK,,text,true,,709,915,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=Mac&filter_category_id=0&limit=5,1011,0,705
+1784626066107,1572,/index.php-232,200,OK,,text,true,,31695,986,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,1571,0,801
+1784626076919,845,/users/xuid(2535462844018249)/devices/current/titles/current-237,200,OK,,,true,,250,2954,0,0,https://userpresence.xboxlive.com/users/xuid(2535462844018249)/devices/current/titles/current,845,0,591
+1784626078671,1500,/index.php-238,200,OK,,text,true,,36216,1021,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,1498,0,781
+1784626080333,1116,/index.php-245,200,OK,,text,true,,343,892,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct%2Freview&product_id=60,1116,0,808
+1784626092852,1091,/index.php?route=checkout/cart/add-246,200,OK,,text,true,,2014,1054,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,1091,0,783
+1784626093970,1035,/index.php-248,200,OK,,text,true,,736,906,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,1035,0,741
+1784626111318,1059,/index.php?route=checkout/cart/add-249,200,OK,,text,true,,2014,1054,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,1058,0,750
+1784626112396,1005,/index.php-250,200,OK,,text,true,,736,906,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,1004,0,697
+1784626113874,1524,/index.php-251,200,OK,,text,true,,22131,1003,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,1523,0,808
+1784626117899,163,/ISteamDirectory/GetCMListForConnect/v0001/-255,200,OK,,text,true,,5356,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=3,162,0,114
+1784626117888,255,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLAm8TiMVUFv7rxINDTZohxoqBhAGGAEgAiHOldg5r4iwSClRCboHFZvERjIAEjIJ2AmBUKg636cSEQ1nZ7P-KgoQARgBIAQoBDgEIc6V2DmviLBIKVEJugcVm8RGMgIgBRJDCezLJeN3Xk61EhENUoUdcioKCAIQBxgBIAU4BRIRDexcM6oqCggCEAcYASAFOAUh8on03O-afxcpWQBC20lPMdsyAA==-254,200,OK,,text,true,,538,724,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLAm8TiMVUFv7rxINDTZohxoqBhAGGAEgAiHOldg5r4iwSClRCboHFZvERjIAEjIJ2AmBUKg636cSEQ1nZ7P-KgoQARgBIAQoBDgEIc6V2DmviLBIKVEJugcVm8RGMgIgBRJDCezLJeN3Xk61EhENUoUdcioKCAIQBxgBIAU4BRIRDexcM6oqCggCEAcYASAFOAUh8on03O-afxcpWQBC20lPMdsyAA==?alt=proto,254,0,124
+1784626118124,89,/cmping/-259,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27019/cmping/,89,0,65
+1784626118124,94,/cmping/-257,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27030/cmping/,94,0,72
+1784626118124,101,/cmping/-256,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27034/cmping/,101,0,72
+1784626118124,101,/cmping/-258,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27028/cmping/,101,0,71
+1784626118340,154,/cmping/-261,200,OK,,,true,,194,227,0,0,https://ext2-maa2.steamserver.net/cmping/,154,0,109
+1784626118340,172,/cmping/-260,200,OK,,,true,,194,227,0,0,https://ext1-bom2.steamserver.net/cmping/,172,0,132
+1784626118341,196,/cmping/-263,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27019/cmping/,196,0,144
+1784626118342,195,/cmping/-262,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27020/cmping/,195,0,143
+1784626118707,276,/cmping/-264,200,OK,,,true,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27020/cmping/,276,0,186
+1784626118731,263,/cmping/-265,200,OK,,,true,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27022/cmping/,263,0,175
+1784626119861,73,/cmsocket/-266,400,Bad Request,,text,false,,320,327,0,0,https://ext2-maa2.steamserver.net:27019/cmsocket/,73,0,49
+1784626120519,16,/204-267,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,7
+0,0,cmp1-sto1.steamserver.net:27022,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784626126129,1456,/index.php-268,200,An established connection was aborted by the software in your host machine,,text,false,,21337,974,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,1455,0,791
+1784626126806,1496,/index.php-269,200,OK,,text,true,,21337,974,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,1493,0,776
+0,0,cmp2-fra2.steamserver.net:27020,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784626133799,1107,/index.php-270,302,Found,,text,true,,308,975,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,1107,0,812
+1784626134919,1422,/index.php-271,200,OK,,text,true,,20792,975,0,0,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,1421,0,754
+1784626466807,1733,/-9,200,OK,E-commerceThreadGroup 1-1,text,true,,46269,683,1,1,https://ecommerce-playground.lambdatest.io/,1477,0,759
+1784626466802,1733,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,46269,683,1,1,null,1477,18,759
+1784626468556,703,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,290,0,0
+1784626468556,290,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,290,0,0
+1784626468847,412,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,410,0,0
+1784626469260,409,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,408,0,0
+1784626469671,713,/index.php-49,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,280,0,0
+1784626469671,280,/index.php-49-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,280,0,0
+1784626469952,432,/index.php-49-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,432,0,0
+1784626470386,408,/index.php-50,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,407,0,0
+1784626470796,408,/index.php-71,200,OK,E-commerceThreadGroup 1-1,text,true,,21000,883,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Fforgotten,407,0,0
+1784626471205,920,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21656,2464,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/account,508,0,0
+1784626471205,508,/index.php?route=account/login-93-0,302,Found,E-commerceThreadGroup 1-1,text,true,,314,1507,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,508,0,0
+1784626471714,411,/index.php?route=account/login-93-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21342,957,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/account,410,0,0
+1784626472127,410,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21342,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,409,0,0
+1784626468554,3971,TC_02_Login,200,"Number of samples in transaction : 7, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,148724,9354,1,1,null,2709,13,0
+1784626472537,355,/index.php-225,200,OK,E-commerceThreadGroup 1-1,text,true,,700,826,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=MacBook&filter_category_id=0&limit=5,355,0,0
+1784626472894,766,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,true,,31698,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,510,0,0
+1784626472537,1121,TC_03_SearchProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,32398,1719,1,1,null,865,3,0
+1784626473661,461,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,true,,36221,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,459,0,0
+1784626474123,283,/index.php-245,200,OK,E-commerceThreadGroup 1-1,text,true,,348,799,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct%2Freview&product_id=60,282,0,0
+1784626473661,744,TC_04_OpenProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,36569,1727,1,1,null,741,2,0
+1784626474408,297,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,true,,2019,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,297,0,0
+1784626474707,287,/index.php-248,200,OK,E-commerceThreadGroup 1-1,text,true,,741,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,287,0,0
+1784626474407,584,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,2760,1774,1,1,null,584,4,0
+1784626474996,352,/index.php?route=checkout/cart/add-249,200,OK,E-commerceThreadGroup 1-1,text,true,,2019,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,352,0,0
+1784626475350,292,/index.php-250,200,OK,E-commerceThreadGroup 1-1,text,true,,741,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,292,0,0
+1784626475644,423,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,true,,22146,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,422,0,0
+1784626474995,1067,TC_06_ViewCart,200,"Number of samples in transaction : 3, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,24906,2684,1,1,null,1066,6,0
+1784626476069,408,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21344,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,407,0,0
+1784626476478,664,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,21110,1762,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/logout,284,0,0
+1784626476478,284,/index.php-270-0,302,Found,E-commerceThreadGroup 1-1,text,true,,313,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,284,0,0
+1784626476763,379,/index.php-270-1,200,OK,E-commerceThreadGroup 1-1,text,true,,20797,880,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/logout,379,0,0
+1784626477143,409,/index.php-271,200,OK,E-commerceThreadGroup 1-1,text,true,,20797,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,408,0,0
+1784626476068,1481,TC_07_LogOut,200,"Number of samples in transaction : 3, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,63251,3525,1,1,null,1099,3,0
+1784626508214,1695,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,46269,683,1,1,null,0,4,741
+1784626508217,1695,/-9,200,OK,E-commerceThreadGroup 1-1,text,true,,46269,683,1,1,https://ecommerce-playground.lambdatest.io/,1438,0,741
+1784626509914,4139,TC_02_Login,200,"Number of samples in transaction : 7, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,148728,9324,1,1,null,0,6,0
+1784626509914,715,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,303,0,0
+1784626509914,304,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,303,0,0
+1784626510218,411,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,410,0,0
+1784626510630,357,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,357,0,0
+1784626510988,665,/index.php-49,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,275,0,0
+1784626510988,275,/index.php-49-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,275,0,0
+1784626511263,390,/index.php-49-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,389,0,0
+1784626511654,358,/index.php-50,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,356,0,0
+1784626512013,407,/index.php-71,200,OK,E-commerceThreadGroup 1-1,text,true,,21000,883,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Fforgotten,407,0,0
+1784626512422,1226,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21658,2434,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/account,560,0,0
+1784626512422,560,/index.php?route=account/login-93-0,302,Found,E-commerceThreadGroup 1-1,text,true,,314,1477,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,560,0,0
+1784626512983,665,/index.php?route=account/login-93-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21344,957,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/account,411,0,0
+1784626513649,411,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21344,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,410,0,0
+1784626514061,1158,TC_03_SearchProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,32391,1719,1,1,null,0,4,0
+1784626514061,356,/index.php-225,200,OK,E-commerceThreadGroup 1-1,text,true,,700,826,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=MacBook&filter_category_id=0&limit=5,355,0,0
+1784626514420,802,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,true,,31691,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,561,0,0
+1784626515223,830,TC_04_OpenProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,36566,1727,1,1,null,0,3,0
+1784626515224,426,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,true,,36218,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,422,0,0
+1784626515651,404,/index.php-245,200,OK,E-commerceThreadGroup 1-1,text,true,,348,799,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct%2Freview&product_id=60,404,0,0
+1784626516056,645,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,2761,1774,1,1,null,0,1,0
+1784626516056,359,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,true,,2019,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,359,0,0
+1784626516416,286,/index.php-248,200,OK,E-commerceThreadGroup 1-1,text,true,,742,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,286,0,0
+1784626516703,1042,TC_06_ViewCart,200,"Number of samples in transaction : 3, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,24896,2684,1,1,null,0,3,0
+1784626516703,309,/index.php?route=checkout/cart/add-249,200,OK,E-commerceThreadGroup 1-1,text,true,,2019,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,309,0,0
+1784626517013,292,/index.php-250,200,OK,E-commerceThreadGroup 1-1,text,true,,742,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,291,0,0
+1784626517305,441,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,true,,22135,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,440,0,0
+1784626517747,1530,TC_07_LogOut,200,"Number of samples in transaction : 3, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,63251,3525,1,1,null,0,4,0
+1784626517748,460,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21344,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,459,0,0
+1784626518209,663,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,21110,1762,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/logout,275,0,0
+1784626518209,275,/index.php-270-0,302,Found,E-commerceThreadGroup 1-1,text,true,,313,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,275,0,0
+1784626518485,387,/index.php-270-1,200,OK,E-commerceThreadGroup 1-1,text,true,,20797,880,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/logout,386,0,0
+1784626518874,407,/index.php-271,200,OK,E-commerceThreadGroup 1-1,text,true,,20797,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,407,0,0
+1784626970488,2031,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,46269,683,1,1,null,0,5,802
+1784626970492,2031,/-9,200,OK,E-commerceThreadGroup 1-1,text,true,,46269,683,1,1,https://ecommerce-playground.lambdatest.io/,1519,0,802
+1784626972524,3526,TC_02_Login,200,"Number of samples in transaction : 4, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,85369,5881,1,1,null,0,6,0
+1784626972525,970,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,286,0,0
+1784626972525,286,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,286,0,0
+1784626972812,683,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,683,0,0
+1784626973498,664,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,409,0,0
+1784626974163,1228,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21660,2424,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/account,510,0,0
+1784626974163,510,/index.php?route=account/login-93-0,302,Found,E-commerceThreadGroup 1-1,text,true,,314,1467,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,510,0,0
+1784626974674,717,/index.php?route=account/login-93-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21346,957,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/account,717,0,0
+1784626975392,664,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21346,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,410,0,0
+1784626976057,1126,TC_03_SearchProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,32410,1719,1,1,null,0,2,0
+1784626976058,357,/index.php-225,200,OK,E-commerceThreadGroup 1-1,text,true,,700,826,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=MacBook&filter_category_id=0&limit=5,357,0,0
+1784626976416,769,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,true,,31710,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,767,0,0
+1784626977186,1004,TC_04_OpenProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,36591,1727,1,1,null,0,2,0
+1784626977186,716,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,true,,36243,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,459,0,0
+1784626977903,288,/index.php-245,200,OK,E-commerceThreadGroup 1-1,text,true,,348,799,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct%2Freview&product_id=60,288,0,0
+1784626978192,609,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,2810,1774,1,1,null,0,2,0
+1784626978192,306,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,true,,2019,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,306,0,0
+1784626978499,303,/index.php-248,200,OK,E-commerceThreadGroup 1-1,text,true,,791,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,303,0,0
+1784626978803,735,TC_06_ViewCart,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,26815,910,1,1,null,0,1,0
+1784626978804,735,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,true,,26815,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,734,0,0
+1784626979540,1385,TC_07_LogOut,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,42518,2643,1,1,null,0,2,0
+1784626979540,715,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21408,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,714,0,0
+1784626980256,670,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,21110,1762,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/logout,282,0,0
+1784626980256,282,/index.php-270-0,302,Found,E-commerceThreadGroup 1-1,text,true,,313,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,282,0,0
+1784626980539,387,/index.php-270-1,200,OK,E-commerceThreadGroup 1-1,text,true,,20797,880,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/logout,386,0,0
+1784628245498,1830,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,46269,683,1,1,null,0,8,855
+1784628245505,1830,/-9,200,OK,E-commerceThreadGroup 1-1,text,true,,46269,683,1,1,https://ecommerce-playground.lambdatest.io/,1571,0,855
+1784628247336,2386,TC_02_Login,200,"Number of samples in transaction : 4, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,84835,5861,1,1,null,0,24,0
+1784628247356,694,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,297,0,0
+1784628247356,297,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,297,0,0
+1784628247654,396,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,395,0,0
+1784628248052,411,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,409,0,0
+1784628248464,610,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21123,1501,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,609,0,0
+1784628249075,671,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1810,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,278,0,0
+1784628249075,278,/index.php-95-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,278,0,0
+1784628249354,392,/index.php-95-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,903,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,391,0,0
+1784628249746,737,TC_03_SearchProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,32080,1719,1,1,null,0,3,0
+1784628249747,298,/index.php-225,200,OK,E-commerceThreadGroup 1-1,text,true,,700,826,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmaza%2Fproduct%2Fproduct%2Fautocomplete&filter_name=MacBook&filter_category_id=0&limit=5,298,0,0
+1784628250046,439,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,true,,31380,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,435,0,0
+1784628250486,718,TC_04_OpenProduct,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,36295,1727,1,1,null,0,2,0
+1784628250487,433,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,true,,35947,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,432,0,0
+1784628250921,285,/index.php-245,200,OK,E-commerceThreadGroup 1-1,text,true,,348,799,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct%2Freview&product_id=60,285,0,0
+1784628251207,630,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,2752,1774,1,1,null,0,1,0
+1784628251207,293,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,true,,2015,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,293,0,0
+1784628251501,337,/index.php-248,200,OK,E-commerceThreadGroup 1-1,text,true,,737,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,336,0,0
+1784628251839,463,TC_06_ViewCart,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,22072,910,1,1,null,0,1,0
+1784628251839,463,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,true,,22072,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,462,0,0
+1784628252303,1122,TC_07_LogOut,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,42527,2640,1,1,null,0,2,0
+1784628252304,713,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21539,1758,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,278,0,0
+1784628252304,278,/index.php-269-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,278,0,0
+1784628252582,435,/index.php-269-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21227,877,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,434,0,0
+1784628253018,409,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,20988,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,408,0,0
+1784629143236,1925,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,45899,683,1,1,null,0,4,899
+1784629143239,1925,/-9,200,OK,E-commerceThreadGroup 1-1,text,true,,45899,683,1,1,https://ecommerce-playground.lambdatest.io/,1617,0,899
+1784629145165,3015,TC_02_Login,200,"Number of samples in transaction : 4, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,84835,5856,1,1,null,0,7,0
+1784629145168,815,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,352,0,0
+1784629145168,352,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,352,0,0
+1784629145521,462,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,462,0,0
+1784629145984,409,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,408,0,0
+1784629146394,818,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21123,1496,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,818,0,0
+1784629147213,973,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1810,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,560,0,0
+1784629147213,560,/index.php-95-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,560,0,0
+1784629147774,412,/index.php-95-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,903,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,411,0,0
+1784629148187,459,TC_03_SearchProduct,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,31380,893,1,1,null,0,1,0
+1784629148188,459,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,true,,31380,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,457,0,0
+1784629148648,816,TC_04_OpenProduct,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,35949,928,1,1,null,0,1,0
+1784629148649,816,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,true,,35949,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,560,0,0
+1784629149466,712,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,2752,1774,1,1,null,0,2,0
+1784629149466,304,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,true,,2015,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,304,0,0
+1784629149772,408,/index.php-248,200,OK,E-commerceThreadGroup 1-1,text,true,,737,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,407,0,0
+1784629150180,514,TC_06_ViewCart,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,22072,910,1,1,null,0,1,0
+1784629150181,514,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,true,,22072,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,513,0,0
+1784629150695,1278,TC_07_LogOut,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,42527,2640,1,1,null,0,3,0
+1784629150696,818,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21539,1758,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,303,0,0
+1784629150696,303,/index.php-269-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,303,0,0
+1784629151000,514,/index.php-269-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21227,877,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,513,0,0
+1784629151514,460,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,20988,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,460,0,0
+1784629174855,1845,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,45899,683,1,1,null,0,4,820
+1784629174858,1845,/-9,200,OK,E-commerceThreadGroup 1-1,text,true,,45899,683,1,1,https://ecommerce-playground.lambdatest.io/,1590,0,820
+1784629176706,2267,TC_02_Login,200,"Number of samples in transaction : 4, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,84835,5856,1,1,null,0,6,0
+1784629176709,662,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,274,0,0
+1784629176709,274,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,274,0,0
+1784629176983,388,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,387,0,0
+1784629177372,358,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,357,0,0
+1784629177730,613,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21123,1496,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,612,0,0
+1784629178344,634,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1810,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,285,0,0
+1784629178344,285,/index.php-95-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,285,0,0
+1784629178630,348,/index.php-95-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,903,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,348,0,0
+1784629178979,796,TC_03_SearchProduct,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,31380,893,1,1,null,0,1,0
+1784629178980,796,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,true,,31380,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,540,0,0
+1784629179777,411,TC_04_OpenProduct,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,35949,928,1,1,null,0,1,0
+1784629179777,411,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,true,,35949,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,410,0,0
+1784629180189,578,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,2752,1774,1,1,null,0,4,0
+1784629180190,302,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,true,,2015,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,302,0,0
+1784629180494,276,/index.php-248,200,OK,E-commerceThreadGroup 1-1,text,true,,737,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=217847,276,0,0
+1784629180771,490,TC_06_ViewCart,200,"Number of samples in transaction : 1, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,22072,910,1,1,null,0,2,0
+1784629180772,490,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,true,,22072,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,489,0,0
+1784629181263,1174,TC_07_LogOut,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,true,,42527,2640,1,1,null,0,2,0
+1784629181263,766,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21539,1758,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,362,0,0
+1784629181263,362,/index.php-269-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,362,0,0
+1784629181624,405,/index.php-269-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21227,877,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,404,0,0
+1784629182030,408,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,20988,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,407,0,0
+1784631398140,1764,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",E-commerceThreadGroup 1-1,,false,Response was null,45899,683,1,1,null,0,10,790
+1784631398143,1764,/-9,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,45899,683,1,1,https://ecommerce-playground.lambdatest.io/,1507,0,790
+1784631399915,2545,TC_02_Login,200,"Number of samples in transaction : 4, number of failing samples : 0",E-commerceThreadGroup 1-1,,false,Response was null,84835,5846,1,1,null,0,7,0
+1784631399918,654,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,273,0,0
+1784631399918,273,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,273,0,0
+1784631400192,380,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,379,0,0
+1784631400573,359,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,358,0,0
+1784631400934,868,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21123,1486,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,867,0,0
+1784631401803,664,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1810,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,269,0,0
+1784631401803,269,/index.php-95-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,269,0,0
+1784631402073,394,/index.php-95-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,903,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,393,0,0
+1784631402468,834,TC_03_SearchProduct,200,"Number of samples in transaction : 1, number of failing samples : 1",E-commerceThreadGroup 1-1,,false,Response was null,31380,893,1,1,null,0,1,0
+1784631402468,834,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,31380,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,816,0,0
+1784631403304,701,TC_04_OpenProduct,200,"Number of samples in transaction : 2, number of failing samples : 2",E-commerceThreadGroup 1-1,,false,Response was null,36373,928,1,1,null,0,7,0
+1784631403305,697,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,35946,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,441,0,0
+1784631404008,4,Debug Sampler,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,427,0,1,1,null,0,0,0
+1784631404012,725,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 2",E-commerceThreadGroup 1-1,,false,Response was null,2428,1774,1,1,null,0,2,0
+1784631404013,449,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,2015,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,449,0,0
+1784631404463,276,/index.php-248,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,413,813,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=216864,275,0,0
+1784631404739,441,TC_06_ViewCart,200,"Number of samples in transaction : 1, number of failing samples : 1",E-commerceThreadGroup 1-1,,false,Response was null,22072,910,1,1,null,0,1,0
+1784631404740,441,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,22072,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,440,0,0
+1784631405182,1124,TC_07_LogOut,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,false,Response was null,42527,2640,1,1,null,0,2,0
+1784631405182,715,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21539,1758,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,268,0,0
+1784631405182,268,/index.php-269-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,268,0,0
+1784631405451,446,/index.php-269-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21227,877,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,445,0,0
+1784631405898,409,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,20988,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,408,0,0
+1784876653371,2056,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 1",E-commerceThreadGroup 1-1,,false,Response was null,46132,683,1,1,null,0,27,824
+1784876653383,2056,/-9,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,46132,683,1,1,https://ecommerce-playground.lambdatest.io/,1800,0,824
+1784876655455,2441,TC_02_Login,200,"Number of samples in transaction : 4, number of failing samples : 0",E-commerceThreadGroup 1-1,,false,Response was null,84835,5846,1,1,null,0,52,0
+1784876655503,754,/index.php-47,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1700,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,343,0,0
+1784876655503,343,/index.php-47-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,852,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,343,0,0
+1784876655853,404,/index.php-47-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,848,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,403,0,0
+1784876656258,409,/index.php-48,200,OK,E-commerceThreadGroup 1-1,text,true,,21014,850,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogin,408,0,0
+1784876656668,613,/index.php?route=account/login-93,200,OK,E-commerceThreadGroup 1-1,text,true,,21123,1486,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,613,0,0
+1784876657282,665,/index.php-95,200,OK,E-commerceThreadGroup 1-1,text,true,,21349,1810,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,275,0,0
+1784876657282,275,/index.php-95-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,907,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,275,0,0
+1784876657558,389,/index.php-95-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21037,903,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,388,0,0
+1784876657948,461,TC_03_SearchProduct,200,"Number of samples in transaction : 1, number of failing samples : 1",E-commerceThreadGroup 1-1,,false,Response was null,31380,893,1,1,null,0,2,0
+1784876657949,461,/index.php-232,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,31380,893,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fsearch&search=MacBook,458,0,0
+1784876658412,416,TC_04_OpenProduct,200,"Number of samples in transaction : 2, number of failing samples : 2",E-commerceThreadGroup 1-1,,false,Response was null,36354,928,1,1,null,0,18,0
+1784876658412,408,/index.php-238,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,35949,928,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=product%2Fproduct&product_id=60&search=MacBook,406,0,0
+1784876658837,8,Debug Sampler,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,405,0,1,1,null,0,0,0
+1784876658846,299,TC_05_AddToCart,200,"Number of samples in transaction : 2, number of failing samples : 2",E-commerceThreadGroup 1-1,,false,Response was null,3286,961,1,1,null,0,8,0
+1784876658846,299,/index.php?route=checkout/cart/add-246,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,2015,961,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout/cart/add,299,0,0
+1784876659153,0,/index.php-248,Non HTTP response code: java.net.URISyntaxException,Non HTTP response message: Illegal character in query at index 108: https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=${EntryID},E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,1271,0,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=extension%2Fmz_widget%2Ftotal%2Freload&entry_id=${EntryID},0,0,0
+1784876659154,435,TC_06_ViewCart,200,"Number of samples in transaction : 1, number of failing samples : 1",E-commerceThreadGroup 1-1,,false,Response was null,22072,910,1,1,null,0,1,0
+1784876659154,435,/index.php-251,200,OK,E-commerceThreadGroup 1-1,text,false,Test failed: text expected to contain /My Account/,22072,910,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=checkout%2Fcart,434,0,0
+1784876659590,1070,TC_07_LogOut,200,"Number of samples in transaction : 2, number of failing samples : 0",E-commerceThreadGroup 1-1,,false,Response was null,42527,2640,1,1,null,0,2,0
+1784876659590,664,/index.php-269,200,OK,E-commerceThreadGroup 1-1,text,true,,21539,1758,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,276,0,0
+1784876659590,276,/index.php-269-0,302,Found,E-commerceThreadGroup 1-1,text,true,,312,881,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Faccount,276,0,0
+1784876659866,388,/index.php-269-1,200,OK,E-commerceThreadGroup 1-1,text,true,,21227,877,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account/login,387,0,0
+1784876660256,406,/index.php-270,200,OK,E-commerceThreadGroup 1-1,text,true,,20988,882,1,1,https://ecommerce-playground.lambdatest.io/index.php?route=account%2Flogout,404,0,0

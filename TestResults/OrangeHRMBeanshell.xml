@@ -1,0 +1,264 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1784796647213,184,/v1/issuetoken-2,200,OK,,text,true,,957,923,0,0,https://oauthaccountmanager.googleapis.com/v1/issuetoken,182,0,97
+1784796646918,484,/v1/issuetoken-1,200,OK,,text,true,,1096,922,0,0,https://oauthaccountmanager.googleapis.com/v1/issuetoken,483,0,308
+1784796647591,181,/time/1/current-3,200,OK,,text,true,,1182,417,0,0,http://clients2.google.com/time/1/current?cup2key=10%3A1Mm2y--dAUh9G1xgxjJxxryZQeazFcKUxvt5dUjX5HQ&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,180,0,106
+1784796648237,187,/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D-4,500,Internal Server Error,,text,false,,592,3320,0,0,https://clients4.google.com/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D,186,0,116
+0,0,mtalk.google.com:443,,Only ASCII supported in headers (perhaps SSL was used?),,,false,,251,0,0,0,null,0,0,0
+1784796648846,491,/v1/issuetoken-5,200,OK,,text,true,,1104,921,0,0,https://oauthaccountmanager.googleapis.com/v1/issuetoken,179,0,87
+1784796649977,227,/c2dm/register3-7,Non HTTP response code: java.lang.IllegalArgumentException,Non HTTP response message: Missing location header in redirect for POST https://android.clients.google.com/c2dm/register3 HTTP/1.1,,text,false,,486,0,0,0,https://android.clients.google.com/c2dm/register3,226,0,120
+1784796649582,980,/OneCollector/1.0/-6,400,Exception while decoding the payload,,text,false,,551,1545,0,0,https://mobile.events.data.microsoft.com/OneCollector/1.0/,979,0,521
+1784796650575,250,/uma/v2-12,400,Bad Request,,text,false,,1844,36538,0,0,https://clientservices.googleapis.com/uma/v2,249,0,98
+1784796650540,285,/uma/v2-9,400,Bad Request,,text,false,,1844,44783,0,0,https://clientservices.googleapis.com/uma/v2,284,0,116
+1784796650550,287,/uma/v2-11,400,Bad Request,,text,false,,1844,43693,0,0,https://clientservices.googleapis.com/uma/v2,286,0,111
+1784796650546,311,/uma/v2-10,400,Bad Request,,text,false,,1844,47872,0,0,https://clientservices.googleapis.com/uma/v2,310,0,101
+1784796649977,1000,/OneCollector/1.0/-8,400,Exception while decoding the payload,,text,false,,551,1523,0,0,https://mobile.events.data.microsoft.com/OneCollector/1.0/,999,0,527
+1784796651584,270,/uma/v2-13,400,Bad Request,,text,false,,1844,47327,0,0,https://clientservices.googleapis.com/uma/v2,269,0,85
+1784796651605,264,/uma/v2-14,400,Bad Request,,text,false,,1844,49109,0,0,https://clientservices.googleapis.com/uma/v2,263,0,102
+1784796651620,281,/uma/v2-15,400,Bad Request,,text,false,,1844,46992,0,0,https://clientservices.googleapis.com/uma/v2,279,0,96
+1784796651649,310,/uma/v2-16,400,Bad Request,,text,false,,1844,43366,0,0,https://clientservices.googleapis.com/uma/v2,309,0,87
+1784796651680,294,/uma/v2-20,400,Bad Request,,text,false,,1844,51348,0,0,https://clientservices.googleapis.com/uma/v2,293,0,103
+1784796651664,318,/uma/v2-18,400,Bad Request,,text,false,,1844,46946,0,0,https://clientservices.googleapis.com/uma/v2,317,0,111
+1784796651674,311,/uma/v2-19,400,Bad Request,,text,false,,1844,48792,0,0,https://clientservices.googleapis.com/uma/v2,311,0,126
+1784796651657,392,/uma/v2-17,400,Bad Request,,text,false,,1844,51305,0,0,https://clientservices.googleapis.com/uma/v2,391,0,109
+1784796651734,335,/uma/v2-23,400,Bad Request,,text,false,,1844,47620,0,0,https://clientservices.googleapis.com/uma/v2,334,0,116
+1784796651682,394,/uma/v2-21,400,Bad Request,,text,false,,1844,50157,0,0,https://clientservices.googleapis.com/uma/v2,393,0,187
+1784796651759,328,/uma/v2-22,400,Bad Request,,text,false,,1844,50501,0,0,https://clientservices.googleapis.com/uma/v2,327,0,140
+1784796651763,352,/uma/v2-25,400,Bad Request,,text,false,,1844,48704,0,0,https://clientservices.googleapis.com/uma/v2,351,0,129
+1784796651785,337,/uma/v2-27,400,Bad Request,,text,false,,1844,42027,0,0,https://clientservices.googleapis.com/uma/v2,337,0,161
+1784796651763,358,/uma/v2-24,400,Bad Request,,text,false,,1844,48773,0,0,https://clientservices.googleapis.com/uma/v2,353,0,160
+1784796651818,315,/uma/v2-28,400,Bad Request,,text,false,,1844,42688,0,0,https://clientservices.googleapis.com/uma/v2,314,0,135
+1784796651839,318,/uma/v2-30,400,Bad Request,,text,false,,1844,50160,0,0,https://clientservices.googleapis.com/uma/v2,317,0,121
+1784796651809,359,/uma/v2-29,400,Bad Request,,text,false,,1844,51300,0,0,https://clientservices.googleapis.com/uma/v2,358,0,150
+1784796651848,326,/uma/v2-31,400,Bad Request,,text,false,,1844,52242,0,0,https://clientservices.googleapis.com/uma/v2,322,0,129
+1784796651927,330,/uma/v2-34,400,Bad Request,,text,false,,1844,51177,0,0,https://clientservices.googleapis.com/uma/v2,330,0,130
+1784796651760,482,/search/warmup.html-26,200,OK,,text,true,,1870,880,0,0,https://www.google.com/search/warmup.html,481,0,144
+1784796651921,361,/uma/v2-33,400,Bad Request,,text,false,,1844,53028,0,0,https://clientservices.googleapis.com/uma/v2,361,0,139
+1784796651908,351,/uma/v2-32,400,Bad Request,,text,false,,1844,47164,0,0,https://clientservices.googleapis.com/uma/v2,350,0,151
+1784796651993,353,/uma/v2-35,400,Bad Request,,text,false,,1844,50201,0,0,https://clientservices.googleapis.com/uma/v2,352,0,160
+1784796652014,347,/uma/v2-36,400,Bad Request,,text,false,,1844,51457,0,0,https://clientservices.googleapis.com/uma/v2,346,0,146
+1784796652034,343,/uma/v2-37,400,Bad Request,,text,false,,1844,51210,0,0,https://clientservices.googleapis.com/uma/v2,341,0,123
+1784796652073,319,/uma/v2-38,400,Bad Request,,text,false,,1844,50666,0,0,https://clientservices.googleapis.com/uma/v2,318,0,104
+1784796652074,334,/uma/v2-39,400,Bad Request,,text,false,,1844,51635,0,0,https://clientservices.googleapis.com/uma/v2,333,0,132
+1784796652096,375,/uma/v2-40,400,Bad Request,,text,false,,1844,51145,0,0,https://clientservices.googleapis.com/uma/v2,373,0,141
+1784796652183,349,/uma/v2-41,400,Bad Request,,text,false,,1844,50073,0,0,https://clientservices.googleapis.com/uma/v2,348,0,136
+1784796652237,351,/uma/v2-44,400,Bad Request,,text,false,,1844,50207,0,0,https://clientservices.googleapis.com/uma/v2,350,0,143
+1784796652210,402,/uma/v2-42,400,Bad Request,,text,false,,1844,50497,0,0,https://clientservices.googleapis.com/uma/v2,401,0,145
+1784796652244,404,/uma/v2-45,400,Bad Request,,text,false,,1844,50789,0,0,https://clientservices.googleapis.com/uma/v2,403,0,143
+1784796652293,379,/uma/v2-43,400,Bad Request,,text,false,,1844,47869,0,0,https://clientservices.googleapis.com/uma/v2,378,0,192
+1784796653097,305,/uma/v2-46,400,Bad Request,,text,false,,1844,50290,0,0,https://clientservices.googleapis.com/uma/v2,304,0,84
+1784796653194,292,/uma/v2-47,400,Bad Request,,text,false,,1844,47537,0,0,https://clientservices.googleapis.com/uma/v2,291,0,100
+1784796653209,304,/uma/v2-48,400,Bad Request,,text,false,,1844,51563,0,0,https://clientservices.googleapis.com/uma/v2,302,0,95
+1784796653289,300,/uma/v2-49,400,Bad Request,,text,false,,1844,51314,0,0,https://clientservices.googleapis.com/uma/v2,299,0,119
+1784796653495,320,/uma/v2-50,400,Bad Request,,text,false,,1844,50593,0,0,https://clientservices.googleapis.com/uma/v2,316,0,90
+1784796653525,306,/uma/v2-51,400,Bad Request,,text,false,,1844,50361,0,0,https://clientservices.googleapis.com/uma/v2,305,0,83
+1784796654036,248,/uma/v2-52,400,Bad Request,,text,false,,1844,48760,0,0,https://clientservices.googleapis.com/uma/v2,248,0,81
+1784796654106,263,/uma/v2-54,400,Bad Request,,text,false,,1844,34640,0,0,https://clientservices.googleapis.com/uma/v2,262,0,96
+1784796654057,321,/uma/v2-53,400,Bad Request,,text,false,,1844,47927,0,0,https://clientservices.googleapis.com/uma/v2,319,0,100
+1784796654228,244,/uma/v2-56,400,Bad Request,,text,false,,1844,19140,0,0,https://clientservices.googleapis.com/uma/v2,241,0,84
+1784796654259,274,/uma/v2-57,400,Bad Request,,text,false,,1844,51032,0,0,https://clientservices.googleapis.com/uma/v2,272,0,89
+1784796654289,249,/uma/v2-58,400,Bad Request,,text,false,,1844,35558,0,0,https://clientservices.googleapis.com/uma/v2,248,0,96
+1784796654381,220,/uma/v2-59,400,Bad Request,,text,false,,1844,20961,0,0,https://clientservices.googleapis.com/uma/v2,217,0,86
+1784796654382,270,/uma/v2-60,400,Bad Request,,text,false,,1844,18791,0,0,https://clientservices.googleapis.com/uma/v2,269,0,101
+1784796654441,252,/uma/v2-61,400,Bad Request,,text,false,,1844,20067,0,0,https://clientservices.googleapis.com/uma/v2,251,0,79
+1784796654459,241,/uma/v2-62,400,Bad Request,,text,false,,1844,34718,0,0,https://clientservices.googleapis.com/uma/v2,240,0,85
+1784796654558,243,/uma/v2-63,400,Bad Request,,text,false,,1844,34237,0,0,https://clientservices.googleapis.com/uma/v2,243,0,100
+1784796654592,325,/uma/v2-64,400,Bad Request,,text,false,,1844,36735,0,0,https://clientservices.googleapis.com/uma/v2,323,0,108
+1784796654131,1317,/OneCollector/1.0/-55,400,Exception while decoding the payload,,text,false,,551,19403,0,0,https://self.events.data.microsoft.com/OneCollector/1.0/,1317,0,557
+1784796656152,214,/uma/v2-65,400,Bad Request,,text,false,,1844,19115,0,0,https://clientservices.googleapis.com/uma/v2,213,0,80
+1784796656298,227,/uma/v2-66,400,Bad Request,,text,false,,1844,35978,0,0,https://clientservices.googleapis.com/uma/v2,226,0,94
+1784796656323,263,/uma/v2-67,400,Bad Request,,text,false,,1844,50243,0,0,https://clientservices.googleapis.com/uma/v2,262,0,85
+1784796656467,353,/uma/v2-68,400,Bad Request,,text,false,,1844,36546,0,0,https://clientservices.googleapis.com/uma/v2,352,0,100
+1784796656633,316,/uma/v2-69,400,Bad Request,,text,false,,1844,35606,0,0,https://clientservices.googleapis.com/uma/v2,315,0,175
+1784796656746,235,/uma/v2-71,400,Bad Request,,text,false,,1844,19460,0,0,https://clientservices.googleapis.com/uma/v2,234,0,92
+1784796656637,377,/uma/v2-70,400,Bad Request,,text,false,,1844,48896,0,0,https://clientservices.googleapis.com/uma/v2,376,0,170
+1784796656986,253,/uma/v2-72,400,Bad Request,,text,false,,1844,49284,0,0,https://clientservices.googleapis.com/uma/v2,253,0,87
+1784796657097,281,/uma/v2-73,400,Bad Request,,text,false,,1844,49905,0,0,https://clientservices.googleapis.com/uma/v2,281,0,90
+1784796657153,273,/uma/v2-74,400,Bad Request,,text,false,,1844,48544,0,0,https://clientservices.googleapis.com/uma/v2,272,0,110
+1784796657230,268,/uma/v2-75,400,Bad Request,,text,false,,1844,44411,0,0,https://clientservices.googleapis.com/uma/v2,267,0,98
+1784796657300,278,/uma/v2-77,400,Bad Request,,text,false,,1844,51524,0,0,https://clientservices.googleapis.com/uma/v2,277,0,89
+1784796657289,299,/uma/v2-76,400,Bad Request,,text,false,,1844,49622,0,0,https://clientservices.googleapis.com/uma/v2,298,0,96
+1784796657494,266,/uma/v2-78,400,Bad Request,,text,false,,1844,44848,0,0,https://clientservices.googleapis.com/uma/v2,265,0,89
+1784796657588,279,/uma/v2-80,400,Bad Request,,text,false,,1844,48138,0,0,https://clientservices.googleapis.com/uma/v2,279,0,100
+1784796657579,320,/uma/v2-79,400,Bad Request,,text,false,,1844,50538,0,0,https://clientservices.googleapis.com/uma/v2,319,0,108
+1784796657823,254,/uma/v2-81,400,Bad Request,,text,false,,1844,50860,0,0,https://clientservices.googleapis.com/uma/v2,253,0,82
+1784796657895,275,/uma/v2-82,400,Bad Request,,text,false,,1844,50915,0,0,https://clientservices.googleapis.com/uma/v2,274,0,113
+1784796657907,264,/uma/v2-84,400,Bad Request,,text,false,,1844,50245,0,0,https://clientservices.googleapis.com/uma/v2,263,0,106
+1784796657904,279,/uma/v2-83,400,Bad Request,,text,false,,1844,49580,0,0,https://clientservices.googleapis.com/uma/v2,278,0,93
+1784796658530,320,/get/notifications-85,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,75
+1784796658533,317,/uma/v2-88,400,Bad Request,,text,false,,1844,49135,0,0,https://clientservices.googleapis.com/uma/v2,316,0,85
+1784796658530,325,/get/notifications-89,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,73
+1784796658881,304,/courses-structure/getAll-90,204,No Content,,,true,,586,539,0,0,https://lms-server-3-wedg.onrender.com/courses-structure/getAll,0,0,65
+1784796658530,751,/get/notifications-86,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,68
+1784796658530,752,/courses-structure/getAll-87,204,No Content,,,true,,586,539,0,0,https://lms-server-3-wedg.onrender.com/courses-structure/getAll,0,0,70
+1784796659090,261,/uma/v2-91,400,Bad Request,,text,false,,1844,51205,0,0,https://clientservices.googleapis.com/uma/v2,260,0,88
+1784796659127,267,/uma/v2-93,400,Bad Request,,text,false,,1844,50977,0,0,https://clientservices.googleapis.com/uma/v2,265,0,108
+1784796659157,272,/uma/v2-95,400,Bad Request,,text,false,,1844,50633,0,0,https://clientservices.googleapis.com/uma/v2,271,0,93
+1784796659123,313,/uma/v2-92,400,Bad Request,,text,false,,1844,32582,0,0,https://clientservices.googleapis.com/uma/v2,312,0,110
+1784796659148,325,/uma/v2-94,400,Bad Request,,text,false,,1844,51301,0,0,https://clientservices.googleapis.com/uma/v2,325,0,102
+1784796659231,242,/uma/v2-96,400,Bad Request,,text,false,,1844,48473,0,0,https://clientservices.googleapis.com/uma/v2,242,0,86
+1784796659524,1048,/get/notifications-97,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,74
+1784796660292,1317,/OneCollector/1.0/-98,400,Exception while decoding the payload,,text,false,,551,19436,0,0,https://self.events.data.microsoft.com/OneCollector/1.0/,1316,0,548
+1784796665938,302,/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin-101,200,OK,,text,true,,4461,6281,0,0,https://accounts.google.com/ListAccounts?gpsia=1&source=ChromiumBrowser&json=standard&laf=b64bin,301,0,103
+1784796666248,58,/edgedl/release2/chrome_component/V3P1l2hLvLw_7/7_all_sslErrorAssistant.crx3-102,200,OK,,text,true,,5853,303,0,0,http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/V3P1l2hLvLw_7/7_all_sslErrorAssistant.crx3,57,0,31
+1784796666745,61,/edgedl/release2/chrome_component/af5e7gndpipvjfca7x3cj66vwm_2025.7.24.0/gonpemdgkjcecdgbnaabipppbmgfggbe_2025.07.24.00_all_hou4jz7zmeg5zedchpigdjxhve.crx3-105,200,OK,,text,true,,7954,382,0,0,http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/af5e7gndpipvjfca7x3cj66vwm_2025.7.24.0/gonpemdgkjcecdgbnaabipppbmgfggbe_2025.07.24.00_all_hou4jz7zmeg5zedchpigdjxhve.crx3,60,0,28
+1784796666887,424,/service/update2/json-107,200,OK,,text,true,,864,4435,0,0,https://update.googleapis.com/service/update2/json,423,0,179
+1784796667012,348,/service/update2/json-108,200,OK,,text,true,,969,4397,0,0,https://update.googleapis.com/service/update2/json,348,0,80
+1784796667353,219,/edgedl/release2/chrome_component/ac55zopqc7vere3bm2pinwvz3d6q_4/hajigopbbjhghbfimgkfmpenfkclmohk_4_all_gjbna5ieot3u4sywv4o74naely.crx3-109,200,OK,,text,true,,4713,362,0,0,http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/ac55zopqc7vere3bm2pinwvz3d6q_4/hajigopbbjhghbfimgkfmpenfkclmohk_4_all_gjbna5ieot3u4sywv4o74naely.crx3,219,0,32
+1784796667714,535,/service/update2/json-111,200,OK,,text,true,,909,4159,0,0,https://update.googleapis.com/service/update2/json,534,0,181
+1784796667640,764,/componentupdater/api/v1/update?cup2key=7:6AfijoKxOnVhTPFKus4QgUL1MlA6giMQsqYq1BMqb3Q&cup2hreq=c10b6b28109b58ae8e19d048348b9ff04a749663572c5117fba65bb661adbeed-110,200,OK,,text,true,,2167,18527,0,0,https://edge.microsoft.com/componentupdater/api/v1/update?cup2key=7:6AfijoKxOnVhTPFKus4QgUL1MlA6giMQsqYq1BMqb3Q&cup2hreq=c10b6b28109b58ae8e19d048348b9ff04a749663572c5117fba65bb661adbeed,763,0,255
+1784796668673,75,/edgedl/release2/chrome_component/lkptbildbpqiy52krytlomh6za_2026.3.23.1/kiabhabjdbkjdpjbpigfodbdjmbglcoo_2026.03.23.01_all_lij76gb6h65kut3ntuqwmflaom.crx3-112,200,OK,,text,true,,9890,382,0,0,http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/lkptbildbpqiy52krytlomh6za_2026.3.23.1/kiabhabjdbkjdpjbpigfodbdjmbglcoo_2026.03.23.01_all_lij76gb6h65kut3ntuqwmflaom.crx3,65,0,38
+1784796666784,2536,/dynamic/pedagogy/getAll-106,204,No Content,,,true,,586,538,0,0,https://lms-server-3-wedg.onrender.com/dynamic/pedagogy/getAll,0,0,69
+1784796660595,8724,/courses-structure/getAll-99,304,Not Modified,,,true,,499,863,0,0,https://lms-server-3-wedg.onrender.com/courses-structure/getAll,0,0,66
+1784796669010,501,/service/update2/json-113,200,OK,,text,true,,966,4398,0,0,https://update.googleapis.com/service/update2/json,500,0,256
+1784796666446,3131,/OneCollector/1.0/-104,400,Exception while decoding the payload,,text,false,,551,19436,0,0,https://self.events.data.microsoft.com/OneCollector/1.0/,3130,0,2227
+1784796669342,439,/courses-structure/getAll-115,204,No Content,,,true,,586,539,0,0,https://lms-server-3-wedg.onrender.com/courses-structure/getAll,0,0,161
+1784796669012,891,/get/notifications-114,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,253
+1784796666332,3571,/get/notifications-103,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,73
+1784796665930,4632,/edgedl/diffgen-puffin/bjbcblmdcnggnibecjikpoljcgkbgphl/32e36e845cb6813d251ed99df64beb99075920aa619ac5f6f635b3deb0c018d7-100,200,OK,,text,true,,4499152,347,0,0,http://edgedl.me.gvt1.com/edgedl/diffgen-puffin/bjbcblmdcnggnibecjikpoljcgkbgphl/32e36e845cb6813d251ed99df64beb99075920aa619ac5f6f635b3deb0c018d7,1658,0,89
+1784796670101,1066,/dynamic/pedagogy/getAll-116,304,Not Modified,,,true,,497,860,0,0,https://lms-server-3-wedg.onrender.com/dynamic/pedagogy/getAll,0,0,94
+1784796672110,328,/service/update2/json-118,200,OK,,text,true,,946,3532,0,0,https://update.googleapis.com/service/update2/json,326,0,84
+1784796673612,1807,/OneCollector/1.0/-119,400,Exception while decoding the payload,,text,false,,551,2155,0,0,https://mobile.events.data.microsoft.com/OneCollector/1.0/,1807,0,1219
+1784796674103,2425,/web/index.php/auth/login-121,200,OK,,text,true,,2309,701,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,2424,0,1489
+1784796673683,2881,/OneCollector/1.0/-120,400,Exception while decoding the payload,,text,false,,551,19436,0,0,https://self.events.data.microsoft.com/OneCollector/1.0/,2881,0,1447
+1784796677527,231,/uma/v2-127,400,Bad Request,,text,false,,1844,5491,0,0,https://clientservices.googleapis.com/uma/v2,231,0,100
+1784796677806,970,/service/update2/json?cup2key=16:_EBdoutMEBIzXPqAT3km5XLfiboN8cka7A92kqR9ekk&cup2hreq=ab16b219f94da1291550f326eabbd3b5a864ddc8d87f6177c00f193a53f177aa-128,200,OK,,text,true,,2152,10495,0,0,https://update.googleapis.com/service/update2/json?cup2key=16:_EBdoutMEBIzXPqAT3km5XLfiboN8cka7A92kqR9ekk&cup2hreq=ab16b219f94da1291550f326eabbd3b5a864ddc8d87f6177c00f193a53f177aa,967,0,679
+1784796670108,9324,/courses-structure/getAll-117,200,An established connection was aborted by the software in your host machine,,text,false,,13056,809,0,0,https://lms-server-3-wedg.onrender.com/courses-structure/getAll,9247,0,91
+1784796676555,3007,/get/notifications-122,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,66
+0,0,securitydomain-pa.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784796681549,346,/get/notifications-131,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,53
+1784796680784,1137,/uma/v2-130,400,Bad Request,,text,false,,1844,169013,0,0,https://clientservices.googleapis.com/uma/v2,1136,0,705
+1784796679578,2881,/get/notifications-129,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,141
+1784796682472,1025,/get/notifications-132,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,84
+1784796683510,1356,/get/notifications-133,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,82
+1784796684880,1025,/get/notifications-134,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,62
+0,0,memex-pa.googleapis.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,lms-server-3-wedg.onrender.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784796686744,1101,/get/notifications-135,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,124
+0,0,mtalk.google.com:5228,,Only ASCII supported in headers (perhaps SSL was used?),,,false,,251,0,0,0,null,0,0,0
+1784796691552,574,/get/notifications-136,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,53
+1784796692140,1024,/get/notifications-137,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,79
+1784796692700,561,/dapi/me-138,200,OK,,text,true,,19190,2529,0,0,https://prod.rewardsplatform.microsoft.com/dapi/me?channel=edge&options=Profile%2CPromotions%2CRebates,263,0,108
+1784796693801,406,/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D-139,500,Internal Server Error,,text,false,,681,3345,0,0,https://clients4.google.com/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D,180,0,101
+1784796676625,18312,/web/dist/css/app.css-124,200,OK,,text,true,,168286,672,0,0,https://opensource-demo.orangehrmlive.com/web/dist/css/app.css?v=1783336755185,3813,0,3003
+1784796695433,97,/captiveportal/generate_204-140,502,Bad Gateway,,,false,,459,563,0,0,http://edge-http.microsoft.com/captiveportal/generate_204,97,0,72
+1784796676616,19301,/web/dist/css/chunk-vendors.css-123,200,OK,,text,true,,250938,682,0,0,https://opensource-demo.orangehrmlive.com/web/dist/css/chunk-vendors.css?v=1783336755185,6866,0,5937
+1784796696003,117,/statics/icons/favicon.ico-141,200,OK,,bin,true,,1027,931,0,0,https://assets.msn.com/statics/icons/favicon.ico,0,0,103
+1784796696505,42,"/service/news/feed/pages/rubyfeed?User=m-17B6C7639014625B0DD1D35191B96395&activityId=6a61d1b8-d6fe-46f8-9088-11c6224480cf&apikey=1hYoJsIRvPEnSkk0hlnJF2092mHqiz7xFenIFKa9uc&apptype=edgeChromium&audienceMode=adult&caller=bgtask&clientTimeStamp=2026-07-23T14%3A21%3A36.464%2B05%3A30&clientUtcOffset=330&cm=en-in&column=c1&contentType=article,video,slideshow,webcontent&dhp=1&dprValue=1&duotone=true&it=app&memory=16&newsSkip=0&newsTop=48&ocid=rubyntp&pgname=ruby&pgtype=dhp&prerender=1&scn=APP_ANON&timeOut=2000&uxmode=ruby&vpSize=616x807&wposchema=byregion-142",200,OK,,text,true,,2652,1076,0,0,"https://assets.msn.com/service/news/feed/pages/rubyfeed?User=m-17B6C7639014625B0DD1D35191B96395&activityId=6a61d1b8-d6fe-46f8-9088-11c6224480cf&apikey=1hYoJsIRvPEnSkk0hlnJF2092mHqiz7xFenIFKa9uc&apptype=edgeChromium&audienceMode=adult&caller=bgtask&clientTimeStamp=2026-07-23T14%3A21%3A36.464%2B05%3A30&clientUtcOffset=330&cm=en-in&column=c1&contentType=article,video,slideshow,webcontent&dhp=1&dprValue=1&duotone=true&it=app&memory=16&newsSkip=0&newsTop=48&ocid=rubyntp&pgname=ruby&pgtype=dhp&prerender=1&scn=APP_ANON&timeOut=2000&uxmode=ruby&vpSize=616x807&wposchema=byregion",41,0,32
+1784796696523,153,/c2dm/register3-143,Non HTTP response code: java.lang.IllegalArgumentException,Non HTTP response message: Missing location header in redirect for POST https://android.clients.google.com/c2dm/register3 HTTP/1.1,,text,false,,486,0,0,0,https://android.clients.google.com/c2dm/register3,152,0,76
+1784796696559,733,/service/news/feed/pages/rubyfeed-144,200,OK,,text,true,,114790,7062,0,0,https://assets.msn.com/service/news/feed/pages/rubyfeed?User=m-17B6C7639014625B0DD1D35191B96395&activityId=6a61d1b8-d6fe-46f8-9088-11c6224480cf&apikey=1hYoJsIRvPEnSkk0hlnJF2092mHqiz7xFenIFKa9uc&apptype=edgeChromium&audienceMode=adult&caller=bgtask&clientTimeStamp=2026-07-23T14%3A21%3A36.464%2B05%3A30&clientUtcOffset=330&cm=en-in&column=c1&contentType=article%2Cvideo%2Cslideshow%2Cwebcontent&dhp=1&dprValue=1&duotone=true&it=app&memory=16&newsSkip=0&newsTop=48&ocid=rubyntp&pgname=ruby&pgtype=dhp&prerender=1&scn=APP_ANON&timeOut=2000&uxmode=ruby&vpSize=616x807&wposchema=byregion,730,0,33
+1784796697846,289,/service/segments/recoitems/weather-145,200,OK,,text,true,,8565,7186,0,0,https://assets.msn.com/service/segments/recoitems/weather?apikey=UhJ4G66OjyLbn9mXARgajXLiLw6V75sHnfpU60aJBB&activityId=6a61d1b8-d6fe-46f8-9088-11c6224480cf&ocid=weather-peregrine&cm=en-in&it=app&user=m-17B6C7639014625B0DD1D35191B96395&scn=APP_ANON&appId=4de6fc9f-3262-47bf-9c99-e189a8234fa2&wrapodata=false&includemapsmetadata=true&cuthour=true&distanceinkm=0&regionDataCount=20&orderby=distance&days=5&pageOcid=anaheim-dhp-peregrine&source=undefined_csr&fdhead=prg-1sw-wxncvf%2Cprg-1sw-wxtrlog%2Cprg-1sw-wxtrlogp%2C1s-wxrb-dpsc-r%2CPRG-1SW-WXWPDEL%2CPRG-1SW-WXWPDS%2CPRG-1SW-WXWPTLI%2Cprg-1sw-wxaqif%2Cprg-1sw-wxaqifct%2Cprg-1sw-weacopilot&contentcount=3&region=in&market=en-in&locale=en-in,288,0,24
+0,0,ntp.msn.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784796698841,44,/edge/ntp/service-worker.js-146,304,Not Modified,,text,true,,955,8038,0,0,https://ntp.msn.com/edge/ntp/service-worker.js?bundlevariant=ruby&bundles=latest&riverAgeMinutes=2880&navAgeMinutes=2880&networkTimeoutSeconds=5&bgTaskNetworkTimeoutSeconds=8&enableNetworkFirst=true&enableEmptySectionRoute=true&enableNavPreload=true&enableStaticAdsRouting=true,0,0,27
+1784796676627,22927,/web/dist/js/app.js-126,200,OK,,text,true,,1544772,656,0,0,https://opensource-demo.orangehrmlive.com/web/dist/js/app.js?v=1783336755185,1063,0,311
+1784796676627,24753,/web/dist/js/chunk-vendors.js-125,200,OK,,text,true,,1711494,666,0,0,https://opensource-demo.orangehrmlive.com/web/dist/js/chunk-vendors.js?v=1783336755185,1958,0,1008
+1784796701211,284,/dynamic/pedagogy/getAll-147,204,No Content,,,true,,586,538,0,0,https://lms-server-3-wedg.onrender.com/dynamic/pedagogy/getAll,0,0,55
+1784796701553,288,/get/notifications-149,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,54
+1784796701866,449,/web/dist/favicon.ico-152,200,OK,,bin,true,,1544,718,0,0,https://opensource-demo.orangehrmlive.com/web/dist/favicon.ico?v=1783336755185,449,0,300
+1784796701510,991,/dynamic/pedagogy/getAll-148,304,Not Modified,,,true,,497,860,0,0,https://lms-server-3-wedg.onrender.com/dynamic/pedagogy/getAll,0,0,53
+1784796701862,932,/web/index.php/core/i18n/messages-151,200,OK,,text,true,,102793,694,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,760,0,295
+1784796701861,1001,/get/notifications-150,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,62
+1784796702975,426,/web/images/default.svg-156,200,OK,,text,true,,2633,704,0,0,https://opensource-demo.orangehrmlive.com/web/images/default.svg,425,0,285
+1784796702973,432,/web/dist/img/blob.svg-155,200,OK,,text,true,,1258,715,0,0,https://opensource-demo.orangehrmlive.com/web/dist/img/blob.svg,432,0,290
+1784796702960,586,/web/images/ohrm_branding.png-153,200,OK,,bin,true,,31379,726,0,0,https://opensource-demo.orangehrmlive.com/web/images/ohrm_branding.png?v=1783336755185,580,0,296
+1784796703363,242,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSQQlx0MhB461LMBIPDeeNQA4qCBABGAEgBDgEEg8NzkFMeioIEAIYAiAEOAQh9KXClZfOzHUpncE_NIzhIE4yAiAC-159,200,OK,,text,true,,548,588,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSQQlx0MhB461LMBIPDeeNQA4qCBABGAEgBDgEEg8NzkFMeioIEAIYAiAEOAQh9KXClZfOzHUpncE_NIzhIE4yAiAC?alt=proto,241,0,130
+1784796703047,584,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-regular.woff2-158,200,OK,,text,true,,26853,749,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-regular.woff2,580,0,295
+1784796703044,606,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-800.woff2-157,200,OK,,text,true,,26749,745,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-800.woff2,598,0,302
+1784796703421,700,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-600.woff2-161,200,OK,,text,true,,26789,745,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-600.woff2,697,0,293
+1784796702961,1175,/web/images/ohrm_logo.png-154,200,OK,,bin,true,,325411,706,0,0,https://opensource-demo.orangehrmlive.com/web/images/ohrm_logo.png,589,0,302
+1784796703417,1020,/web/dist/fonts/bootstrap-icons.woff2-160,200,OK,,text,true,,122267,726,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/bootstrap-icons.woff2,708,0,298
+1784796704824,103,/th-162,200,OK,,bin,true,,1638,3196,0,0,https://www.bing.com/th?id=OCGE.9p4q82w7cd1f_abtesting_baf9c909-0bea-4b44-b66e-a711f3231bf8&pid=uxf&rf=hubstream_fallback.jpg&w=20&h=20&qlt=90&c=1&rs=1,103,0,76
+1784796708708,432,/courses-structure/getAll-163,204,No Content,,,true,,586,539,0,0,https://lms-server-3-wedg.onrender.com/courses-structure/getAll,0,0,135
+1784796709550,450,/uma/v2-165,400,Bad Request,,text,false,,1844,132913,0,0,https://clientservices.googleapis.com/uma/v2,449,0,112
+1784796711539,153,/th-166,200,OK,,bin,true,,12468,3154,0,0,https://th.bing.com/th?id=ORMS.de999c073549ff0fea703bde1724e181&pid=Wdp&w=312&h=196&qlt=90&c=1&rs=1&dpr=1&p=0,152,0,126
+1784796711611,299,/extensionrevocation/v1/threatListUpdates:fetch-168,200,OK,,text,true,,762,754,0,0,https://edge.microsoft.com/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTUwLjAuNDA3OC44MxobCAEQCBoNMTc4NDc4NTYwNDYyNSIEIAEgAigEIgIIAQ%3D%3D&ct=application%2Fx-protobuf&key=d414dd4f9db345fa8003e32adc81b362,299,0,114
+1784796711551,381,/get/notifications-167,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,115
+1784796713029,504,/uma/v2-170,400,Bad Request,,text,false,,1844,55939,0,0,https://clientservices.googleapis.com/uma/v2,504,0,101
+1784796714932,14,/connecttest.txt-171,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (ipv6.msftconnecttest.com),,text,false,,2140,0,0,0,http://ipv6.msftconnecttest.com/connecttest.txt,0,0,14
+1784796711944,6524,/get/notifications-169,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,119
+1784796709152,9326,/courses-structure/getAll-164,200,OK,,text,true,,13063,809,0,0,https://lms-server-3-wedg.onrender.com/courses-structure/getAll,8893,0,102
+1784796718490,1084,/get/notifications-172,304,Not Modified,,,true,,496,853,0,0,https://lms-server-3-wedg.onrender.com/get/notifications,0,0,120
+1784796719419,328,/getAll/client-173,404,Not Found,,text,false,,743,603,0,0,https://lms-server-3-wedg.onrender.com/getAll/client,328,0,57
+1784796719498,344,/categories/getAll-174,204,No Content,,,true,,586,532,0,0,https://lms-server-3-wedg.onrender.com/categories/getAll,0,0,80
+1784796719852,1693,/categories/getAll-175,304,Not Modified,,,true,,498,855,0,0,https://lms-server-3-wedg.onrender.com/categories/getAll,0,0,204
+0,0,c.bing.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,c.msn.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784796743105,1520,/OneCollector/1.0/-176,400,Exception while decoding the payload,,text,false,,551,2947,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,1520,0,1014
+1784796743932,897,/web/index.php/auth/validate-177,302,Found,,text,true,,1647,1144,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,896,0,335
+1784796744844,857,/web/index.php/dashboard/index-178,200,OK,,text,true,,2804,862,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,857,0,344
+1784796745492,871,/extensiondiagnostic/v1/activitystatus-179,200,OK,,text,true,,890,480,0,0,https://edge.microsoft.com/extensiondiagnostic/v1/activitystatus?x=id%3Dajdpfmkffanmkhejnopjppegokpogffp%26v%3D3.17.0,871,0,567
+1784796745832,634,/web/index.php/core/i18n/messages-180,304,Not Modified,,,true,,856,788,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,308
+1784796746707,222,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLAmvTyx_rP-tUxINDZFhlU4qBhgBIAU4BSGPPQEGvDq-kSnoTxumKRXRbjIA-187,200,OK,,text,true,,502,560,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSLAmvTyx_rP-tUxINDZFhlU4qBhgBIAU4BSGPPQEGvDq-kSnoTxumKRXRbjIA?alt=proto,222,0,93
+1784796746663,520,/web/images/orangehrm-logo.png-182,200,OK,,bin,true,,3646,732,0,0,https://opensource-demo.orangehrmlive.com/web/images/orangehrm-logo.png?v=1783336755185,519,0,332
+1784796747194,909,/web/index.php/api/v2/dashboard/employees/action-summary-188,200,OK,,text,true,,1025,770,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/action-summary,909,0,406
+1784796746676,1865,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-300.woff2-185,200,OK,,text,true,,26561,745,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-300.woff2,1692,0,310
+1784796746663,2113,/web/index.php/api/v2/dashboard/employees/time-at-work-183,200,OK,,text,true,,2113,830,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/time-at-work?timezoneOffset=5.5&currentDate=2026-07-23&currentTime=14%3A22,2113,0,1492
+1784796746600,2281,/web/images/orange.png-181,200,OK,,bin,true,,17527,724,0,0,https://opensource-demo.orangehrmlive.com/web/images/orange.png?v=1783336755185,2281,0,332
+1784796746674,2207,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-700.woff2-184,200,OK,,text,true,,27281,745,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-700.woff2,1953,0,1328
+1784796746679,2235,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-italic.woff2-186,200,OK,,text,true,,27769,748,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-italic.woff2,1874,0,914
+1784796748557,776,/web/index.php/api/v2/buzz/feed-190,200,OK,,text,true,,3781,744,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/buzz/feed?limit=5&offset=0&sortOrder=DESC&sortField=share.createdAtUtc,775,0,337
+1784796748115,1586,/web/index.php/api/v2/dashboard/shortcuts-189,200,OK,,text,true,,1112,755,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/shortcuts,1585,0,917
+1784796748931,1161,/web/index.php/api/v2/dashboard/employees/locations-194,200,OK,,text,true,,1148,765,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/locations,1160,0,310
+1784796748790,1397,/web/index.php/api/v2/dashboard/employees/leaves-191,200,OK,,text,true,,1580,778,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/leaves?date=2026-07-23,1396,0,312
+1784796749608,964,/users/xuid(2535462844018249)/devices/current/titles/current-196,200,OK,,,true,,250,2954,0,0,https://userpresence.xboxlive.com/users/xuid(2535462844018249)/devices/current/titles/current,964,0,685
+1784796748902,2091,/web/index.php/events/push-192,200,OK,,text,true,,981,773,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/events/push,2090,0,1305
+1784796750230,774,/OneCollector/1.0/-200,400,Exception while decoding the payload,,text,false,,551,2947,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,773,0,382
+1784796750112,934,/web/images/dashboard_empty_widget_watermark.png-198,200,OK,,bin,true,,42881,734,0,0,https://opensource-demo.orangehrmlive.com/web/images/dashboard_empty_widget_watermark.png,789,0,323
+1784796748904,2300,/web/index.php/api/v2/dashboard/employees/subunit-193,200,OK,,text,true,,1255,763,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/dashboard/employees/subunit,2300,0,1292
+1784796749544,2055,/web/index.php/pim/viewPhoto/empNumber/277-195,200,OK,,bin,true,,5707,728,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/277,2054,0,1030
+1784796749714,2150,/web/index.php/pim/viewPhoto/empNumber/7-197,200,OK,,bin,true,,17283,726,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,2149,0,1305
+1784796750206,1774,/web/index.php/buzz/photo/13-199,200,OK,,bin,true,,5666,714,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/buzz/photo/13,1773,0,1319
+1784796751102,987,/web/index.php/pim/viewPhoto/empNumber/11-202,200,OK,,bin,true,,22842,727,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/11,985,0,318
+1784796751061,1047,/web/index.php/pim/viewPhoto/empNumber/22-201,200,OK,,bin,true,,33922,727,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/22,1032,0,310
+1784796751656,627,/web/index.php/pim/viewPhoto/empNumber/259-204,200,OK,,bin,true,,5713,728,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/259,626,0,321
+1784796751235,1258,/web/index.php/buzz/photo/9-203,200,OK,,bin,true,,124645,713,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/buzz/photo/9,928,0,322
+0,0,lms-smartcliff.vercel.app:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,functional.events.data.microsoft.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+1784796758879,677,/OneCollector/1.0/-206,400,Exception while decoding the payload,,text,false,,551,2947,0,0,https://functional.events.data.microsoft.com/OneCollector/1.0/,677,0,357
+1784796761733,143,/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D-208,500,Internal Server Error,,text,false,,711,3404,0,0,https://clients4.google.com/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D,141,0,75
+1784796761353,611,/web/index.php/pim/viewMyDetails-207,302,Found,,text,true,,1654,843,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMyDetails,610,0,309
+1784796761985,728,/web/index.php/pim/viewPersonalDetails/empNumber/7-209,200,OK,,text,true,,5275,861,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7,728,0,286
+1784796762828,626,/web/index.php/core/i18n/messages-210,304,Not Modified,,,true,,856,808,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,310
+1784796763709,195,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSlwEJgbFKYjL2rcQSDw1raJpuKggQBxgBIAU4BRIPDTEj1CsqCBAAGAEgATgBEg8NT54n-CoIEAQYASAEOAQSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBhILDZFhlU4qBBgBIAUSDQ2RYZVOKgYYASACOAISDQ2RYZVOKgYYASACOAIhdU4Ebr80_4MpdU4Ebr80_4MyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhtEa2W3-FlA8p6E8bpikV0W4yAA==-217,200,OK,,text,true,,576,768,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkSlwEJgbFKYjL2rcQSDw1raJpuKggQBxgBIAU4BRIPDTEj1CsqCBAAGAEgATgBEg8NT54n-CoIEAQYASAEOAQSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBhILDZFhlU4qBBgBIAUSDQ2RYZVOKgYYASACOAISDQ2RYZVOKgYYASACOAIhdU4Ebr80_4MpdU4Ebr80_4MyAiAHEiwJr08sf6z_rVMSDQ2RYZVOKgYYASAFOAUhtEa2W3-FlA8p6E8bpikV0W4yAA==?alt=proto,194,0,79
+1784796763622,855,/web/index.php/api/v2/pim/employees/7/personal-details-212,200,OK,,text,true,,1272,788,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7/personal-details,854,0,283
+1784796763547,961,/web/index.php/pim/viewPhoto/empNumber/7-211,304,Not Modified,,,true,,856,809,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,311
+1784796763636,943,/web/index.php/api/v2/leave/workweek-214,200,OK,,text,true,,1001,722,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,942,0,281
+1784796763639,1007,/web/index.php/api/v2/pim/employees/7/custom-fields-215,200,OK,,text,true,,2018,801,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7/custom-fields?screen=personal,1006,0,304
+1784796763630,1063,/web/index.php/api/v2/pim/employees/7-213,200,OK,,text,true,,1078,709,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7,1062,0,311
+1784796763646,1094,/web/index.php/api/v2/pim/employees/7/screen/personal/attachments-216,200,OK,,text,true,,1182,817,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7/screen/personal/attachments?limit=50&offset=0,1094,0,306
+1784796764526,1194,/web/index.php/api/v2/pim/employees-219,200,OK,,text,true,,7113,707,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees,1192,0,294
+1784796764491,1323,/web/index.php/api/v2/leave/holidays-218,200,OK,,text,true,,2780,746,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,1323,0,288
+1784796764603,1388,/web/index.php/api/v2/leave/workweek-220,200,OK,,text,true,,1001,722,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,1388,0,304
+1784796765827,799,/web/index.php/api/v2/leave/holidays-222,200,OK,,text,true,,2780,746,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,798,0,286
+1784796757918,11087,/login-205,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: This is usually a temporary error during hostname resolution and means that the local server did not receive a response from an authoritative server (lms-smartcliff.vercel.app),,text,false,,2268,0,0,0,https://lms-smartcliff.vercel.app/login,0,0,11087
+1784796764793,7190,/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkShwEJyd4ogQ0mncoSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBBILDZFhlU4qBBgBIAQSCw2RYZVOKgQYASAFEgsNkWGVTioEGAEgBBILDZFhlU4qBBgBIAISCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgACF1TgRuvzT_gyl1TgRuvzT_gzICIAc=-221,200,OK,,text,true,,504,684,0,0,https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTUwLjAuNzg3MS4xMjkShwEJyd4ogQ0mncoSCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgBBILDZFhlU4qBBgBIAQSCw2RYZVOKgQYASAFEgsNkWGVTioEGAEgBBILDZFhlU4qBBgBIAISCw2RYZVOKgQYASAHEgsNkWGVTioEGAEgACF1TgRuvzT_gyl1TgRuvzT_gzICIAc=?alt=proto,7189,0,7082
+1784801277656,1277,/OneCollector/1.0/-1,400,Exception while decoding the payload,,text,false,,551,1525,0,0,https://self.events.data.microsoft.com/OneCollector/1.0/,1276,0,700
+1784801287898,22575,/web/index.php/pim/viewMyDetails-2,302,Found,,text,true,,1654,843,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewMyDetails,22573,0,1489
+1784801327341,231,/time/1/current-4,200,OK,,text,true,,1179,417,0,0,http://clients2.google.com/time/1/current?cup2key=10%3AqiPbnO2-Wh4hhpEkSVsb8CkhWpCzT80lymSMbtknH-Q&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,230,0,127
+1784801310701,26521,/web/index.php/pim/viewPersonalDetails/empNumber/7-3,200,OK,,text,true,,5245,861,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPersonalDetails/empNumber/7,26520,0,7360
+1784801345719,593,/extensiondiagnostic/v1/activitystatus-6,200,OK,,text,true,,890,480,0,0,https://edge.microsoft.com/extensiondiagnostic/v1/activitystatus?x=id%3Dajdpfmkffanmkhejnopjppegokpogffp%26v%3D3.17.0,593,0,287
+1784801337370,14051,/web/index.php/core/i18n/messages-5,304,Not Modified,,,true,,856,808,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,1377
+0,0,mtalk.google.com:5228,,Only ASCII supported in headers (perhaps SSL was used?),,,false,,251,0,0,0,null,0,0,0
+1784801351551,17445,/web/index.php/api/v2/pim/employees/7/personal-details-8,200,OK,,text,true,,1267,788,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7/personal-details,17444,0,3421
+1784801351586,20052,/web/index.php/api/v2/pim/employees/7/custom-fields-11,200,OK,,text,true,,1208,801,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7/custom-fields?screen=personal,20052,0,1343
+1784801351501,20980,/web/index.php/pim/viewPhoto/empNumber/7-7,304,Not Modified,,,true,,856,809,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,1430
+1784801372535,22,/connecttest.txt-16,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (ipv6.msftconnecttest.com),,text,false,,2140,0,0,0,http://ipv6.msftconnecttest.com/connecttest.txt,0,0,22
+1784801351595,22139,/web/index.php/api/v2/pim/employees/7/screen/personal/attachments-12,200,OK,,text,true,,1182,817,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7/screen/personal/attachments?limit=50&offset=0,22138,0,1333
+1784801351580,23962,/web/index.php/api/v2/leave/workweek-10,200,OK,,text,true,,1001,722,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,23960,0,7388
+1784801351565,29309,/web/index.php/api/v2/pim/employees/7-9,200,OK,,text,true,,1077,709,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7,29308,0,15449
+1784801369074,12378,/web/index.php/api/v2/leave/holidays-13,200,OK,,text,true,,2780,746,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,12377,0,388
+0,0,mtalk.google.com:5228,,Only ASCII supported in headers (perhaps SSL was used?),,,false,,251,0,0,0,null,0,0,0
+1784801372505,16356,/web/index.php/api/v2/leave/workweek-15,200,OK,,text,true,,1001,722,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/workweek?model=indexed,16356,0,3406
+1784801373756,24220,/web/index.php/api/v2/leave/holidays-17,200,OK,,text,true,,2780,746,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/leave/holidays?fromDate=2026-01-01&toDate=2026-12-31,24219,0,7433
+1784801371674,28715,/web/index.php/api/v2/pim/employees-14,200,OK,,text,true,,6536,707,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees,28708,0,354
+1784801415172,1765,/service/news/feed/pages/dashboard4-19,200,OK,,text,true,,87245,2378,0,0,https://assets.msn.com/service/news/feed/pages/dashboard4?locale=en-US&region=IN&aver=526.17301.40.0&over=10.0.26200.8894.amd64fre.ge_release.240331-1435&fring=Retail&devicetype=10&oem=HP&smode=false&machineId=%7B987AF22A-F478-4DA1-9BF8-7E024986E7F5%7D&clv=1.0&wprInstalled=true&usri=-1&apikey=lxSNtibdZ45aPe8BHuUR6XwhuuruYfwejEYNpSqgcd&ocid=winp2widget&timeOut=2000&activityId=a72a3a02-7dca-45b3-8759-c986616a7374&user=m-17B6C7639014625B0DD1D35191B96395&cm=en-in&caller=bgtask&theme=light&aeprd=0&aepbd=0&clientLocation=11.00931427724555967%7C76.94489409363225718&clientLocationAccuracy=67.00000000000000000&clientLocationProvider=WiFi&clientLocationTimestamp=2026-07-23T10%3A10%3A14Z&it=app&scn=al_app_anon&clientFeatures=3,1749,0,1148
+1784801404203,15700,/web/index.php/api/v2/pim/employees/7/personal-details-18,200,OK,,text,true,,1267,1080,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/7/personal-details,15700,0,320
+0,0,mtalk.google.com:5228,,Only ASCII supported in headers (perhaps SSL was used?),,,false,,251,0,0,0,null,0,0,0
+1784801425663,395,/time/1/current-20,200,OK,,text,true,,1178,417,0,0,http://clients2.google.com/time/1/current?cup2key=10%3AVm-WEfMhxznOxs9msMlNHSuW-O4FQ23HmvLAdNnCK48&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,394,0,63
