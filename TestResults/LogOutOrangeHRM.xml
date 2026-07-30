@@ -1,0 +1,7 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1785232583103,1599,/web/index.php/auth/logout-75,302,Found,,text,true,,1622,856,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/logout,1599,0,474
+1785232584822,904,/OneCollector/1.0/-77,400,Exception while decoding the payload,,text,false,,551,6292,0,0,https://mobile.events.data.microsoft.com/OneCollector/1.0/,903,0,498
+1785232584719,2377,/web/index.php/auth/login-76,200,OK,,text,true,,2191,855,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,2376,0,393
+1785232586029,1336,/OneCollector/1.0/-78,400,Exception while decoding the payload,,text,false,,551,3870,0,0,https://self.events.data.microsoft.com/OneCollector/1.0/,1335,0,756
+1785232587203,1290,/web/index.php/core/i18n/messages-79,304,Not Modified,,,true,,856,784,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,368
+1785232591020,263,/diagnostics/network?cb=1785232586207-80,200,OK,,text,true,,659,1013,0,0,https://teams.live.com/diagnostics/network?cb=1785232586207,0,0,238

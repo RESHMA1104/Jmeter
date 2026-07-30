@@ -1,0 +1,133 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+0,0,servedbyadbutler.com:443,,"(bad_record_mac) Tag mismatch
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1998,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,userpresence.xboxlive.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,opensource-demo.orangehrmlive.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,opensource-demo.orangehrmlive.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1785231470811,147,/generate_204-1,204,No Content,,,true,,146,319,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,69
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,beacons.gcp.gvt2.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,opensource-demo.orangehrmlive.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,opensource-demo.orangehrmlive.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1785231479824,142,/generate_204-2,204,No Content,,,true,,146,319,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,63
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,beacons.gvt2.com:443,,"An established connection was aborted by the software in your host machine
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,2604,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,arc-ring.msedge.net:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,arc-ring.msedge.net:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,www.bing.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,opensource-demo.orangehrmlive.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,android.clients.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,opensource-demo.orangehrmlive.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+1785231539093,167,/generate_204-3,204,No Content,,,true,,146,319,0,0,http://connectivitycheck.gstatic.com/generate_204,0,0,86
+0,0,mtalk.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+1785231547021,23,/connecttest.txt-4,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (ipv6.msftconnecttest.com),,text,false,,2140,0,0,0,http://ipv6.msftconnecttest.com/connecttest.txt,0,0,23
+1785231547022,124,/connecttest.txt-5,200,OK,,text,true,,187,111,0,0,http://www.msftconnecttest.com/connecttest.txt,124,0,48
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,accounts.google.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,oauthaccountmanager.googleapis.com:443,,"(certificate_unknown) Received fatal alert: certificate_unknown
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1394,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mobile.events.data.microsoft.com:443,,"Remote host terminated the handshake
+**ensure browser is set to accept the JMeter proxy certificate**",,,false,,1490,0,0,0,null,0,0,0
+0,0,mtalk.google.com:443,,Only ASCII supported in headers (perhaps SSL was used?),,,false,,251,0,0,0,null,0,0,0
+1785231683131,826,/OneCollector/1.0/-6,400,Exception while decoding the payload,,text,false,,551,1562,0,0,https://mobile.events.data.microsoft.com/OneCollector/1.0/,825,0,424
+1785231685202,1043,/OneCollector/1.0/-7,400,Exception while decoding the payload,,text,false,,551,1536,0,0,https://mobile.events.data.microsoft.com/OneCollector/1.0/,1042,0,500
+1785231686097,1654,/web/index.php/auth/login-8,200,OK,,text,true,,2282,735,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,1653,0,555
+1785231688625,1,/connecttest.txt-14,Non HTTP response code: java.net.UnknownHostException,Non HTTP response message: No such host is known (ipv6.msftncsi.com),,text,false,,2133,0,0,0,http://ipv6.msftncsi.com/connecttest.txt,0,0,1
+1785231688610,172,/connecttest.txt-13,200,OK,,text,true,,187,147,0,0,http://www.msftncsi.com/connecttest.txt,172,0,169
+1785231687776,1417,/web/dist/css/app.css-10,200,OK,,text,true,,168286,706,0,0,https://opensource-demo.orangehrmlive.com/web/dist/css/app.css?v=1783336755185,789,0,384
+1785231687773,1429,/web/dist/css/chunk-vendors.css-9,200,OK,,text,true,,250938,716,0,0,https://opensource-demo.orangehrmlive.com/web/dist/css/chunk-vendors.css?v=1783336755185,793,0,388
+1785231687777,3350,/web/dist/js/chunk-vendors.js-11,200,OK,,text,true,,1711494,700,0,0,https://opensource-demo.orangehrmlive.com/web/dist/js/chunk-vendors.js?v=1783336755185,687,0,312
+1785231690418,810,/OneCollector/1.0/-15,400,Exception while decoding the payload,,text,false,,551,5493,0,0,https://mobile.events.data.microsoft.com/OneCollector/1.0/,809,0,404
+1785231692556,209,/c2dm/register3-16,Non HTTP response code: java.lang.IllegalArgumentException,Non HTTP response message: Missing location header in redirect for POST https://android.clients.google.com/c2dm/register3 HTTP/1.1,,text,false,,486,0,0,0,https://android.clients.google.com/c2dm/register3,208,0,112
+1785231692801,276,/domainreliability/upload-17,200,OK,,text,true,,806,693,0,0,https://beacons.gcp.gvt2.com/domainreliability/upload,276,0,171
+1785231688409,13470,/web/dist/js/app.js-12,200,OK,,text,true,,1544772,690,0,0,https://opensource-demo.orangehrmlive.com/web/dist/js/app.js?v=1783336755185,873,0,465
+1785231702051,647,/web/dist/favicon.ico-19,200,OK,,bin,true,,1544,719,0,0,https://opensource-demo.orangehrmlive.com/web/dist/favicon.ico?v=1783336755185,646,0,443
+1785231702048,3654,/web/index.php/core/i18n/messages-18,200,OK,,text,true,,102793,695,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,1980,0,379
+1785231705794,725,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-800.woff2-23,200,OK,,text,true,,26749,746,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-800.woff2,723,0,386
+1785231705768,821,/web/images/ohrm_branding.png-20,200,OK,,bin,true,,31379,727,0,0,https://opensource-demo.orangehrmlive.com/web/images/ohrm_branding.png?v=1783336755185,820,0,412
+1785231705795,897,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-regular.woff2-24,200,OK,,text,true,,26853,750,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-regular.woff2,897,0,488
+1785231705803,1297,/web/dist/fonts/bootstrap-icons.woff2-25,200,OK,,text,true,,122267,727,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/bootstrap-icons.woff2,888,0,480
+1785231705771,1638,/web/dist/img/blob.svg-22,200,OK,,text,true,,1258,716,0,0,https://opensource-demo.orangehrmlive.com/web/dist/img/blob.svg,1638,0,1440
+1785231706533,876,/web/dist/fonts/nunito-sans-v6-latin-ext_latin-600.woff2-26,200,OK,,text,true,,26789,746,0,0,https://opensource-demo.orangehrmlive.com/web/dist/fonts/nunito-sans-v6-latin-ext_latin-600.woff2,875,0,468
+1785231705769,1945,/web/images/ohrm_logo.png-21,200,OK,,bin,true,,325411,707,0,0,https://opensource-demo.orangehrmlive.com/web/images/ohrm_logo.png,819,0,411
+1785231709096,372,/v1/pages/ChRDaHJvbWUvMTUxLjAuNzkyMi40NxJBCXHQyEHjrUswEg8N541ADioIEAEYASAEOAQSDw3OQUx6KggQAhgCIAQ4BCH0pcKVl87MdSmdwT80jOEgTjICIAI=-27,200,OK,,text,true,,548,588,0,0,https://content-autofill.googleapis.com/v1/pages/ChRDaHJvbWUvMTUxLjAuNzkyMi40NxJBCXHQyEHjrUswEg8N541ADioIEAEYASAEOAQSDw3OQUx6KggQAhgCIAQ4BCH0pcKVl87MdSmdwT80jOEgTjICIAI=?alt=proto,372,0,260
+1785231711348,258,/v1/issuetoken-28,200,OK,,text,true,,983,921,0,0,https://oauthaccountmanager.googleapis.com/v1/issuetoken,258,0,159
+1785231714109,275,/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D-29,500,Internal Server Error,,text,false,,719,3339,0,0,https://clients4.google.com/chrome-sync/command/?client=Google+Chrome&client_id=MYLOkBDTVR9I0MvLX3zKfA%3D%3D,274,0,162
