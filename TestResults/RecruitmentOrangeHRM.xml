@@ -143,3 +143,106 @@ timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success
 1785310916182,31812,/web/index.php/api/v2/admin/job-titles-187,200,OK,,text,true,,5462,774,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/job-titles?limit=0,31812,0,473
 1785310916136,60732,/web/index.php/pim/viewPhoto/empNumber/7-185,504,Gateway Time-out,,text,false,,744,803,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,60731,0,520
 1785310916175,62843,/web/index.php/api/v2/recruitment/vacancies/15-186,200,OK,,text,true,,1232,712,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/recruitment/vacancies/15,62842,0,480
+1785425615830,6113,/web/index.php/recruitment/addJobVacancy-190,200,OK,,text,true,,2757,863,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy,6112,0,892
+1785425622076,3553,/web/index.php/core/i18n/messages-191,304,Not Modified,,,true,,856,799,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,893
+1785425625798,5320,/web/index.php/api/v2/admin/job-titles-194,200,OK,,text,true,,5179,771,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/job-titles?limit=0,5320,0,667
+1785425625717,5646,/web/index.php/pim/viewPhoto/empNumber/7-193,304,Not Modified,,,true,,856,800,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,733
+1785425625695,6181,/web/index.php/admin/theme/image/clientLogo-192,304,Not Modified,,,true,,856,819,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/admin/theme/image/clientLogo?v=1783336755185,0,0,755
+1785425651463,484,/204-195,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,382
+1785425652689,487,/ISteamDirectory/GetCMListForConnect/v0001/-196,200,OK,,text,true,,2242,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=1,486,0,301
+1785425653518,580,/cmping/-197,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27031/cmping/,580,0,454
+1785425653754,446,/cmping/-198,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27029/cmping/,446,0,353
+1785425653949,456,/cmping/-199,200,Connection reset by peer,,,false,,194,233,0,0,https://ext1-bom2.steamserver.net:27034/cmping/,456,0,335
+1785425654268,548,/cmping/-202,200,OK,,,true,,194,227,0,0,https://ext2-bom2.steamserver.net/cmping/,548,0,387
+1785425654386,531,/cmping/-203,200,OK,,,true,,194,227,0,0,https://ext1-maa2.steamserver.net/cmping/,531,0,436
+1785425654267,650,/cmping/-201,200,Connection reset by peer,,,false,,194,233,0,0,https://ext1-maa2.steamserver.net:27029/cmping/,650,0,555
+1785425654634,489,/cmping/-205,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27019/cmping/,489,0,390
+1785425654634,511,/cmping/-204,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27020/cmping/,511,0,397
+1785425655267,469,/cmping/-206,200,OK,,,true,,314,233,0,0,https://cmp2-hkg1.steamserver.net:27025/cmping/,469,0,317
+1785425655314,422,/cmping/-207,200,OK,,,true,,314,227,0,0,https://cmp1-sgp1.steamserver.net/cmping/,422,0,269
+1785425655568,578,/cmping/-209,200,OK,,,true,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27024/cmping/,578,0,382
+1785425655568,578,/cmping/-208,200,Connection reset by peer,,,false,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27018/cmping/,578,0,375
+1785425654194,5846,/web/index.php/api/v2/core/validation/unique-200,200,OK,,text,true,,972,756,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=soft&entityName=Vacancy&attributeName=name,5844,0,628
+1785425658141,3534,/web/index.php/api/v2/core/validation/unique-211,200,OK,,text,true,,972,758,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=softwa&entityName=Vacancy&attributeName=name,3533,0,668
+1785425659486,3725,/web/index.php/api/v2/core/validation/unique-212,200,OK,,text,true,,972,761,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=software+&entityName=Vacancy&attributeName=name,3724,0,1168
+1785425661060,3176,/web/index.php/api/v2/core/validation/unique-213,200,OK,,text,true,,972,762,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=software+E&entityName=Vacancy&attributeName=name,3175,0,1234
+1785425663667,3953,/web/index.php/api/v2/core/validation/unique-214,200,OK,,text,true,,973,769,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=software+Engineer&entityName=Vacancy&attributeName=name,3953,0,1186
+1785425666594,6448,/web/index.php/api/v2/core/validation/unique-216,200,OK,,text,true,,973,769,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Engineer&entityName=Vacancy&attributeName=name,6447,0,921
+1785425665667,7989,/web/index.php/api/v2/core/validation/unique-215,200,OK,,text,true,,972,768,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=oftware+Engineer&entityName=Vacancy&attributeName=name,7989,0,924
+1785425670902,6134,/web/index.php/api/v2/core/validation/unique-217,200,OK,,text,true,,972,770,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Engineers&entityName=Vacancy&attributeName=name,6133,0,815
+1785425681938,4621,/web/index.php/api/v2/core/validation/unique-218,200,OK,,text,true,,973,769,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Engineer&entityName=Vacancy&attributeName=name,4621,0,1141
+1785425684110,4704,/web/index.php/api/v2/core/validation/unique-219,200,OK,,text,true,,972,770,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software++Engineer&entityName=Vacancy&attributeName=name,4703,0,918
+1785425686719,3527,/web/index.php/api/v2/core/validation/unique-220,200,OK,,text,true,,972,774,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Deve+Engineer&entityName=Vacancy&attributeName=name,3526,0,1278
+1785425687843,5783,/web/index.php/api/v2/core/validation/unique-221,200,OK,,text,true,,972,777,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Develop+Engineer&entityName=Vacancy&attributeName=name,5783,0,974
+1785425690058,3771,/web/index.php/api/v2/core/validation/unique-222,200,OK,,text,true,,972,781,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Development+Engineer&entityName=Vacancy&attributeName=name,3771,0,1017
+1785425704861,7094,/web/index.php/api/v2/pim/employees-223,200,OK,,text,true,,969,804,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees?nameOrId=Rangs&includeEmployees=onlyCurrent,7093,0,955
+1785425706123,7676,/web/index.php/api/v2/pim/employees-224,200,OK,,text,true,,1196,803,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees?nameOrId=Rang&includeEmployees=onlyCurrent,7675,0,1328
+1785425656377,61063,/cmsocket/-210,Non HTTP response code: org.apache.http.NoHttpResponseException,Connection reset by peer,,text,false,,1708,0,0,0,https://cmp1-sgp1.steamserver.net/cmsocket/,0,0,284
+1785425717082,709,/204-225,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,606
+1785425718424,801,/ipv6check-226,200,OK,,text,true,,264,234,0,0,http://ipv6check-http.steamserver.net/ipv6check,801,0,391
+1785425728178,471,/ISteamDirectory/GetCMListForConnect/v0001/-227,200,OK,,text,true,,2309,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=1,470,0,378
+1785425728806,354,/cmping/-228,200,OK,,,true,,194,233,0,0,https://ext1-maa2.steamserver.net:27031/cmping/,354,0,258
+1785425728806,354,/cmping/-229,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27022/cmping/,354,0,258
+1785425728806,354,/cmping/-230,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27038/cmping/,354,0,259
+1785425728808,353,/cmping/-231,200,OK,,,true,,194,233,0,0,https://ext1-bom2.steamserver.net:27031/cmping/,353,0,256
+1785425729300,479,/cmping/-232,200,OK,,,true,,194,227,0,0,https://ext2-maa2.steamserver.net/cmping/,479,0,218
+1785425729300,576,/cmping/-233,200,OK,,,true,,194,227,0,0,https://ext2-bom2.steamserver.net/cmping/,576,0,486
+1785425729493,870,/cmping/-234,200,Connection reset by peer,,,false,,314,227,0,0,https://cmp2-sgp1.steamserver.net/cmping/,870,0,502
+1785425729493,998,/cmping/-235,200,Connection reset by peer,,,false,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27020/cmping/,998,0,498
+1785425730002,693,/cmping/-236,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27019/cmping/,693,0,493
+1785425730353,579,/cmping/-238,200,OK,,,true,,314,233,0,0,https://cmp2-hkg1.steamserver.net:27021/cmping/,579,0,447
+1785425731168,401,/cmsocket/-239,400,Bad Request,,text,false,,320,327,0,0,https://ext1-bom2.steamserver.net:27031/cmsocket/,401,0,248
+1785425730293,2053,/cmping/-237,200,Connection reset by peer,,,false,,314,233,0,0,https://cmp3-hkg1.steamserver.net:27023/cmping/,2053,0,1943
+1785425732265,272,/204-240,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,67
+1785425739941,1712,/ISteamDirectory/GetCMListForConnect/v0001/-241,200,OK,,text,true,,2202,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=1,1711,0,1611
+1785425741758,410,/cmping/-245,200,OK,,,true,,194,233,0,0,https://ext1-maa2.steamserver.net:27028/cmping/,410,0,218
+1785425741758,407,/cmping/-242,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27032/cmping/,407,0,207
+1785425741758,483,/cmping/-244,200,OK,,,true,,194,227,0,0,https://ext2-bom2.steamserver.net/cmping/,483,0,413
+1785425741758,576,/cmping/-243,200,OK,,,true,,194,233,0,0,https://ext1-bom2.steamserver.net:27022/cmping/,576,0,417
+1785425742312,467,/cmping/-246,200,OK,,,true,,194,227,0,0,https://ext1-maa2.steamserver.net/cmping/,467,0,371
+1785425742312,467,/cmping/-247,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27030/cmping/,467,0,372
+1785425742373,574,/cmping/-248,200,OK,,,true,,314,233,0,0,https://cmp2-hkg1.steamserver.net:27020/cmping/,574,0,437
+1785425742500,447,/cmping/-249,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27020/cmping/,447,0,303
+1785425742936,457,/cmping/-250,200,OK,,,true,,314,233,0,0,https://cmp2-hkg1.steamserver.net:27022/cmping/,457,0,302
+1785425742936,457,/cmping/-251,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27018/cmping/,457,0,302
+1785425743121,681,/cmping/-253,200,OK,,,true,,314,233,0,0,https://cmp3-hkg1.steamserver.net:27025/cmping/,681,0,481
+1785425743121,681,/cmping/-252,200,OK,,,true,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27024/cmping/,681,0,481
+1785425744059,359,/cmsocket/-254,400,Bad Request,,text,false,,320,327,0,0,https://ext1-maa2.steamserver.net:27028/cmsocket/,358,0,261
+1785425744552,582,/ipv6check-255,200,OK,,text,true,,264,234,0,0,http://ipv6check-http.steamserver.net/ipv6check,582,0,275
+1785425745139,200,/204-256,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,102
+1785425780031,4530,/web/index.php/api/v2/core/validation/unique-257,200,OK,,text,true,,972,781,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Development+Engineer&entityName=Vacancy&attributeName=name,4529,0,946
+1785425784598,3444,/web/index.php/api/v2/recruitment/vacancies-258,200,OK,,text,true,,1240,934,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/recruitment/vacancies,3443,0,1192
+1785425788716,965,/ISteamDirectory/GetCMListForConnect/v0001/-260,200,OK,,text,true,,2159,290,0,0,https://api.steampowered.com/ISteamDirectory/GetCMListForConnect/v0001/?cellid=143&format=vdf&qoslevel=1,964,0,354
+1785425789844,291,/cmping/-261,200,OK,,,true,,194,233,0,0,https://ext2-maa2.steamserver.net:27035/cmping/,291,0,250
+1785425789844,296,/cmping/-263,200,OK,,,true,,194,233,0,0,https://ext1-maa2.steamserver.net:27030/cmping/,296,0,249
+1785425789844,347,/cmping/-264,200,OK,,,true,,194,233,0,0,https://ext1-bom2.steamserver.net:27031/cmping/,347,0,266
+1785425789844,355,/cmping/-262,200,OK,,,true,,194,233,0,0,https://ext2-bom2.steamserver.net:27028/cmping/,355,0,268
+1785425790275,225,/cmping/-267,200,OK,,,true,,194,227,0,0,https://ext2-maa2.steamserver.net/cmping/,225,0,130
+1785425790274,327,/cmping/-265,200,OK,,,true,,194,227,0,0,https://ext1-bom2.steamserver.net/cmping/,327,0,230
+1785425790274,341,/cmping/-266,200,OK,,,true,,314,233,0,0,https://cmp2-sgp1.steamserver.net:27019/cmping/,341,0,229
+1785425790330,373,/cmping/-268,200,OK,,,true,,314,233,0,0,https://cmp1-sgp1.steamserver.net:27019/cmping/,373,0,287
+1785425790709,509,/cmping/-269,200,OK,,,true,,314,233,0,0,https://cmp3-hkg1.steamserver.net:27025/cmping/,509,0,308
+1785425790832,486,/cmping/-272,200,OK,,,true,,314,227,0,0,https://cmp1-sgp1.steamserver.net/cmping/,486,0,387
+1785425790768,563,/cmping/-271,200,OK,,,true,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27024/cmping/,563,0,452
+1785425790768,570,/cmping/-270,200,OK,,,true,,314,233,0,0,https://cmp1-hkg1.steamserver.net:27021/cmping/,570,0,452
+1785425791582,452,/cmsocket/-273,400,Bad Request,,text,false,,320,321,0,0,https://ext2-maa2.steamserver.net/cmsocket/,452,0,354
+1785425788092,3976,/web/index.php/recruitment/addJobVacancy/17-259,200,OK,,text,true,,3025,845,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy/17,3975,0,2002
+1785425792448,610,/ipv6check-275,200,OK,,text,true,,264,234,0,0,http://ipv6check-http.steamserver.net/ipv6check,610,0,302
+1785425792806,319,/204-276,204,No Content,,text,true,,386,243,0,0,http://steamconnecttest.com/204,0,0,251
+1785425792171,2936,/web/index.php/core/i18n/messages-274,304,Not Modified,,,true,,856,802,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,787
+1785425795194,4111,/web/index.php/pim/viewPhoto/empNumber/7-278,304,Not Modified,,,true,,856,803,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,634
+1785425795237,4375,/web/index.php/api/v2/recruitment/vacancies/17-279,200,OK,,text,true,,1240,712,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/recruitment/vacancies/17,4374,0,592
+1785425795182,4840,/web/index.php/admin/theme/image/clientLogo-277,304,Not Modified,,,true,,856,822,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/admin/theme/image/clientLogo?v=1783336755185,0,0,646
+1785425795249,5390,/web/index.php/api/v2/admin/job-titles-280,200,OK,,text,true,,5179,774,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/job-titles?limit=0,5390,0,579
+1785425800140,3671,/web/index.php/api/v2/core/validation/unique-282,200,OK,,text,true,,972,796,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Development+Engineer&entityName=Vacancy&attributeName=name&entityId=17,3670,0,1727
+1785425799632,5407,/web/index.php/api/v2/recruitment/vacancies/17/attachments-281,200,OK,,text,true,,969,724,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/recruitment/vacancies/17/attachments,5407,0,1928
+1785425809738,626,/trap/tokens-283,200,OK,,text,true,,659,853,0,0,https://teams.microsoft.com/trap/tokens,626,0,324
+1785425811200,3057,/web/index.php/api/v2/core/validation/unique-284,200,OK,,text,true,,972,796,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/core/validation/unique?value=Software+Development+Engineer&entityName=Vacancy&attributeName=name&entityId=17,3056,0,599
+1785425814291,3157,/web/index.php/api/v2/recruitment/vacancies/17-285,200,OK,,text,true,,1240,956,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/recruitment/vacancies/17,3157,0,991
+1785425815931,2218,/users/xuid(2535462844018249)/devices/current/titles/current-286,200,OK,,,true,,250,2954,0,0,https://userpresence.xboxlive.com/users/xuid(2535462844018249)/devices/current/titles/current,2218,0,1917
+1785425817847,1939,/Collector/3.0/-287,400,Exception while decoding the payload,,,false,,494,2128,0,0,https://ic3.events.data.microsoft.com/Collector/3.0/,1939,0,816
+1785425820014,2639,/web/index.php/recruitment/addJobVacancy/17-288,200,OK,,text,true,,3025,848,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addJobVacancy/17,2638,0,693
+1785425822754,3174,/web/index.php/core/i18n/messages-289,304,Not Modified,,,true,,856,802,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/core/i18n/messages,0,0,821
+1785425826008,2379,/web/index.php/admin/theme/image/clientLogo-290,304,Not Modified,,,true,,856,822,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/admin/theme/image/clientLogo?v=1783336755185,0,0,643
+1785425826053,2334,/web/index.php/pim/viewPhoto/empNumber/7-291,304,Not Modified,,,true,,856,803,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/pim/viewPhoto/empNumber/7,0,0,596
+1785425826112,2890,/web/index.php/api/v2/recruitment/vacancies/17-292,200,OK,,text,true,,1240,712,0,0,https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/recruitment/vacancies/17,2889,0,741

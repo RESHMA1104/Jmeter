@@ -1,0 +1,62 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1785462777841,32676,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-1,,true,,2293,740,6,13,null,0,184179,1548
+1785462962002,32676,/web/index.php/auth/login-8,200,OK,Recruitment Open Model Thread Group 2-1,text,true,,2293,740,6,13,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,32674,0,1548
+1785462797121,32215,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",TimeTracking Open Model Thread Group 1-1,,true,,2294,740,7,14,null,0,214407,700
+1785463011527,32215,/web/index.php/auth/login-8,200,OK,TimeTracking Open Model Thread Group 1-1,text,true,,2294,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,32214,0,700
+1785462833775,32275,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",TimeTracking Open Model Thread Group 1-2,,true,,2279,740,7,14,null,0,186599,639
+1785463020373,32275,/web/index.php/auth/login-8,200,OK,TimeTracking Open Model Thread Group 1-2,text,true,,2279,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,32274,0,639
+1785462851249,31800,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-2,,true,,2282,740,7,14,null,0,184655,570
+1785463035902,31800,/web/index.php/auth/login-8,200,OK,Recruitment Open Model Thread Group 2-2,text,true,,2282,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,31800,0,570
+1785462859402,32107,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",TimeTracking Open Model Thread Group 1-3,,true,,2274,740,7,14,null,0,188083,560
+1785463047483,32107,/web/index.php/auth/login-8,200,OK,TimeTracking Open Model Thread Group 1-3,text,true,,2274,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,32107,0,560
+1785462871106,31868,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-3,,true,,2288,740,7,14,null,0,189713,641
+1785463060817,31868,/web/index.php/auth/login-8,200,OK,Recruitment Open Model Thread Group 2-3,text,true,,2288,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,31868,0,641
+1785462912230,33722,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-5,,true,,2294,740,7,14,null,0,164959,654
+1785463077188,33722,/web/index.php/auth/login-8,200,OK,Recruitment Open Model Thread Group 2-5,text,true,,2294,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,33721,0,654
+1785462902118,31942,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",TimeTracking Open Model Thread Group 1-6,,true,,2269,740,7,14,null,0,186585,917
+1785463088701,31942,/web/index.php/auth/login-8,200,OK,TimeTracking Open Model Thread Group 1-6,text,true,,2269,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,31941,0,917
+1785462957478,977,TC_01_Launch,500,"Number of samples in transaction : 1, number of failing samples : 1",Recruitment Open Model Thread Group 2-6,,false,,348,740,7,14,null,0,164642,675
+1785463122120,977,/web/index.php/auth/login-8,500,Internal Server Error,Recruitment Open Model Thread Group 2-6,text,false,,348,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,977,0,675
+1785462886934,31946,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-4,,true,,2287,740,7,14,null,0,207805,898
+1785463094737,31946,/web/index.php/auth/login-8,200,OK,Recruitment Open Model Thread Group 2-4,text,true,,2287,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,31946,0,898
+1785462926258,32947,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",TimeTracking Open Model Thread Group 1-7,,true,,2278,740,7,14,null,0,177515,1759
+1785463103772,32947,/web/index.php/auth/login-8,200,OK,TimeTracking Open Model Thread Group 1-7,text,true,,2278,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,32947,0,1759
+1785462896185,31665,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",TimeTracking Open Model Thread Group 1-4,,true,,2276,740,7,14,null,0,243807,725
+1785463139991,31665,/web/index.php/auth/login-8,200,OK,TimeTracking Open Model Thread Group 1-4,text,true,,2276,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,31665,0,725
+1785462897866,32445,TC_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",TimeTracking Open Model Thread Group 1-5,,true,,2290,740,7,14,null,0,248395,703
+1785463146261,32445,/web/index.php/auth/login-8,200,OK,TimeTracking Open Model Thread Group 1-5,text,true,,2290,740,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,32444,0,703
+1785462995326,59330,TC_01_Launch,Non HTTP response code: java.net.SocketException,"Number of samples in transaction : 1, number of failing samples : 1",Recruitment Open Model Thread Group 2-7,,false,,3841,0,7,14,null,0,166466,740
+1785463161790,59330,/web/index.php/auth/login-8,Non HTTP response code: java.net.SocketException,Non HTTP response message: An established connection was aborted by the software in your host machine,Recruitment Open Model Thread Group 2-7,text,false,,3841,0,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,0,0,740
+1785463067705,19773,TC_01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-2,,true,,4464,2112,7,14,null,0,175814,519
+1785463243517,19773,/web/index.php/auth/validate-66,200,OK,Recruitment Open Model Thread Group 2-2,text,true,,4464,2112,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,13009,0,519
+1785463243517,13009,/web/index.php/auth/validate-66-0,302,Found,Recruitment Open Model Thread Group 2-2,text,true,,1652,1144,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,13009,0,519
+1785463256529,6761,/web/index.php/auth/validate-66-1,200,OK,Recruitment Open Model Thread Group 2-2,text,true,,2812,968,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,6760,0,0
+1785462994697,25703,TC_01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-1,,true,,4464,2129,7,14,null,0,255792,614
+1785463250489,25703,/web/index.php/auth/validate-66,200,OK,Recruitment Open Model Thread Group 2-1,text,true,,4464,2129,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,15462,0,614
+1785463250489,15462,/web/index.php/auth/validate-66-0,302,Found,Recruitment Open Model Thread Group 2-1,text,true,,1652,1161,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,15462,0,614
+1785463265953,10239,/web/index.php/auth/validate-66-1,200,OK,Recruitment Open Model Thread Group 2-1,text,true,,2812,968,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,10239,0,0
+1785463092689,22994,TC_01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-3,,true,,4464,2124,7,14,null,0,207615,562
+1785463300302,22994,/web/index.php/auth/validate-66,200,OK,Recruitment Open Model Thread Group 2-3,text,true,,4464,2124,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,13774,0,562
+1785463300302,13774,/web/index.php/auth/validate-66-0,302,Found,Recruitment Open Model Thread Group 2-3,text,true,,1652,1156,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,13774,0,562
+1785463314077,9219,/web/index.php/auth/validate-66-1,200,OK,Recruitment Open Model Thread Group 2-3,text,true,,2812,968,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,9219,0,0
+1785463123100,12059,TC_01_Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Recruitment Open Model Thread Group 2-6,,true,,3794,1999,7,14,null,0,189369,693
+1785463312468,12059,/web/index.php/auth/validate-66,200,OK,Recruitment Open Model Thread Group 2-6,text,true,,3794,1999,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,5813,0,693
+1785463312468,5813,/web/index.php/auth/validate-66-0,302,Found,Recruitment Open Model Thread Group 2-6,text,true,,1534,1036,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,5813,0,693
+1785463318281,6246,/web/index.php/auth/validate-66-1,200,OK,Recruitment Open Model Thread Group 2-6,text,true,,2260,963,7,14,https://opensource-demo.orangehrmlive.com/web/index.php/auth/login,6246,0,0
+1785463323298,0,TC_02_Recruitment,,,Recruitment Open Model Thread Group 2-3,,true,,0,0,7,14,null,0,0,0
+1785463110911,0,TC_01_Login,,,Recruitment Open Model Thread Group 2-5,,true,,0,0,7,14,null,0,0,0
+1785463221124,0,TC_01_Login,,,Recruitment Open Model Thread Group 2-7,,true,,0,0,7,14,null,0,0,0
+1785463263293,0,TC_02_Recruitment,,,Recruitment Open Model Thread Group 2-2,,true,,0,0,7,14,null,0,0,0
+1785463126686,216018,TC_01_Login,Non HTTP response code: java.net.SocketException,,Recruitment Open Model Thread Group 2-4,,false,,5790,1155,3,10,null,0,0,0
+1785463331838,10865,/web/index.php/auth/validate-66,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Recruitment Open Model Thread Group 2-4,text,false,Test failed: code expected to contain /200/,5790,1155,5,12,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,10297,0,674
+1785463331838,10297,/web/index.php/auth/validate-66-0,302,Found,Recruitment Open Model Thread Group 2-4,text,true,,1652,1155,5,12,https://opensource-demo.orangehrmlive.com/web/index.php/auth/validate,10297,0,674
+1785463342135,568,/web/index.php/auth/validate-66-1,Non HTTP response code: java.net.SocketException,Non HTTP response message: Socket closed,Recruitment Open Model Thread Group 2-4,text,false,,4138,0,5,12,https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index,0,0,0
+1785463324537,0,TC_02_Recruitment,,,Recruitment Open Model Thread Group 2-6,,true,,0,0,3,10,null,0,0,0
+1785463276193,0,TC_02_Recruitment,,,Recruitment Open Model Thread Group 2-1,,true,,0,0,3,10,null,0,0,0
+1785463079594,0,TC_01_Login,,,TimeTracking Open Model Thread Group 1-3,,false,Response was null,0,0,7,7,null,0,0,0
+1785463136721,0,TC_01_Login,,,TimeTracking Open Model Thread Group 1-7,,false,Response was null,0,0,7,7,null,0,0,0
+1785463120645,0,TC_01_Login,,,TimeTracking Open Model Thread Group 1-6,,false,Response was null,0,0,7,7,null,0,0,0
+1785463043744,0,TC_01_Login,,,TimeTracking Open Model Thread Group 1-1,,false,Response was null,0,0,7,7,null,0,0,0
+1785463052650,0,TC_01_Login,,,TimeTracking Open Model Thread Group 1-2,,false,Response was null,0,0,7,7,null,0,0,0
+1785463171658,0,TC_01_Login,,,TimeTracking Open Model Thread Group 1-4,,false,Response was null,0,0,7,7,null,0,0,0
+1785463178708,0,TC_01_Login,,,TimeTracking Open Model Thread Group 1-5,,false,Response was null,0,0,7,7,null,0,0,0
